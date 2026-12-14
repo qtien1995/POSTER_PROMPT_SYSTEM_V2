@@ -1,190 +1,128 @@
-# MASTER FONT CATALOG & TYPOGRAPHY SYSTEM V2.6
-**POSTER STUDIO & MASTER PROMPT SYSTEM**  
-**Chuẩn mực thiết kế:** Haute-Couture Editorial, Bìa tạp chí quốc tế (Vogue/Forbes/Monocle), Quảng cáo tài chính Thượng lưu.
+# MASTER FONT CATALOG & MULTI-GENRE TYPOGRAPHY SYSTEM (V10.0)
+
+**Hệ thống phân loại & phối chữ cho Tactile Craft & Visual DNA Studio V10.0** — hỗ trợ dịch dáng chữ sang chất liệu thủ công (giấy cắt, cọ gouache, bản khắc mộc bản, mực in Riso, chỉ thêu) và chuẩn hóa chữ tiếng Việt có dấu 100%.  
+*(Lưu ý: Tối giản chữ cho Google Flow — tối đa 1 tiêu đề ngắn <10 từ + 1 dòng phụ; mọi chữ tiếng Việt phải giữ nguyên 100% chính tả và dấu thanh.)*
 
 ---
 
-## 1. BẢNG PHÂN LOẠI 30+ FONT CHỮ CAO CẤP THEO NHÓM THỊ GIÁC
+## 1. BẢNG PHÂN LOẠI 12 NHÓM FONT ĐA THỂ LOẠI
 
-### Nhóm 1: Luxury & Monumental Display Serifs (Uy quyền, Di sản, Vương giả)
-*Đặc trưng:* Chân chữ sắc bén như dao găm, tỷ lệ La Mã vương giả, nét thanh nét đậm tương phản cực hạn. Rất phù hợp làm từ khóa chính (Hero Keyword) hoặc đổ khối 3D kim loại.
-
-| Tên Font | Đặc Điểm Nhận Diện | Phù Hợp Cho Chủ Đề / Phong Cách | Từ Khóa Prompt AI Kích Hoạt |
+### Nhóm 1: Monumental & Classical Display Serifs (Uy Quyền, Di Sản, Kiến Trúc)
+| Tên Font | Đặc Điểm Nhận Diện | Phù Hợp Cho Chủ Đề | Từ Khóa Prompt AI |
 | :--- | :--- | :--- | :--- |
-| **Trajan Pro** | Chữ in hoa La Mã cổ điển, điêu khắc đá, uy quyền tuyệt đối. | Hoạch định di sản, Quỹ gia tộc, Nền tảng tài chính. | `Trajan Pro monumental Roman imperial serif, chiseled stone capitals` |
-| **Cinzel & Cinzel Decorative** | Cảm hứng Hy Lạp cổ đại, nét vát góc 45° sắc sảo, quý tộc. | Tài sản thịnh vượng, Trụ cột gia đình, Bảo vệ tối cao. | `Cinzel Decorative luxury serif, sharp dagger-like serifs, regal elegance` |
-| **Didot** | Đỉnh cao Haute-couture Pháp thế kỷ 18, nét dọc siêu đậm, nét ngang siêu mảnh. | Khẳng định đẳng cấp, Thành tựu năm, Đầu tư cao cấp. | `French Didot high-fashion editorial serif, extreme vertical-to-horizontal stroke contrast` |
-| **Bodoni** | Phong cách Ý cổ điển, tròn trịa hơn Didot, hình học dứt khoát. | Tạp chí kinh tế, Thương hiệu thượng lưu, Doanh nhân. | `Italian Bodoni modern serif, geometric baseline, punchy bold weights` |
-| **Playfair Display** | Cổ điển thời kỳ Ánh sáng, các đường uốn đuôi chữ duyên dáng. | Hưu trí an nhàn, Tình cảm gia đình, Tích lũy yêu thương. | `Playfair Display transitional serif, graceful italic flourishes, warm sophistication` |
-| **Cormorant Garamond** | Cảm hứng Phục Hưng Claude Garamont, dáng cao thanh tao. | Giáo dục tương lai, Di sản truyền đời, Tĩnh lặng quý phái. | `Cormorant Garamond Renaissance serif, delicate proportions, ethereal luxury` |
-| **Canela** | Giao thoa giữa Sans và Serif, không có chân chữ nhưng nét vuốt như tạc tượng. | Quiet Luxury, Tối giản đương đại, Kiến trúc tài chính. | `Canela display typeface, flare serif, modern sculptured stone aesthetic` |
+| **Trajan Pro** | In hoa La Mã cổ điển, nét tạc đá uy nghi. | Sử thi, bảo tàng, phim lịch sử, triển lãm. | `Trajan Pro monumental Roman serif, chiseled stone capitals` |
+| **Cinzel & Cinzel Decorative** | Cảm hứng cổ điển, chân chữ vát góc sắc sảo. | Nghệ thuật di sản, sân khấu, bìa tiểu thuyết. | `Cinzel Decorative serif, sharp chiseled serifs, classical elegance` |
+| **Didot** | Nét dọc siêu dày, nét ngang siêu mảnh kiểu Pháp. | Thời trang, tạp chí nghệ thuật, mỹ phẩm, trà đạo. | `French Didot editorial serif, extreme thick-thin stroke contrast` |
+| **Bodoni** | Hình học Ý cân đối, tương phản mạnh và dứt khoát. | Ấn phẩm văn hóa, bao bì cao cấp, poster phim. | `Italian Bodoni modern serif, crisp baseline, punchy bold weights` |
+| **Playfair Display** | Đường uốn mềm duyên dáng, ấm áp và trang nhã. | F&B, ẩm thực, sách văn học, lối sống. | `Playfair Display transitional serif, graceful italic flourishes` |
+| **Cormorant Garamond** | Dáng cao thanh tao cảm hứng Phục Hưng. | Thơ ca, triển lãm gốm/tranh, ấn phẩm thủ công. | `Cormorant Garamond Renaissance serif, delicate ethereal proportions` |
+| **Canela** | Giao thoa Sans và Serif, đầu nét vuốt như tạc tượng. | Kiến trúc tối giản, nội thất, thương hiệu thủ công. | `Canela flare serif display, modern sculptured stone aesthetic` |
 
----
-
-### Nhóm 2: High-Fashion & Contemporary Editorial Serifs (Tạp Chí Thời Thượng & Trí Tuệ)
-*Đặc trưng:* Dáng cao thanh mảnh, tỷ lệ hiện đại, phá cách tinh tế, mang hơi thở ấn phẩm New York/Paris đương đại.
-
-| Tên Font | Đặc Điểm Nhận Diện | Phù Hợp Cho Chủ Đề / Phong Cách | Từ Khóa Prompt AI Kích Hoạt |
+### Nhóm 2: Contemporary Editorial Serifs (Tạp Chí Đương Đại & Trí Tuệ)
+| Tên Font | Đặc Điểm Nhận Diện | Phù Hợp Cho Chủ Đề | Từ Khóa Prompt AI |
 | :--- | :--- | :--- | :--- |
-| **Editorial New** | Báo chí thời trang retro thập niên 90, cực kỳ thời thượng. | Tạp chí cố vấn, Báo cáo thị trường, Góc nhìn chuyên gia. | `Editorial New magazine serif, retro 90s New York publication aesthetic` |
-| **Ogg** | Thư pháp thời trang kết hợp Roman Serif, nét cong lả lướt tự do. | Cảm xúc cuộc sống, Ước mơ tương lai, Điểm tựa bình an. | `Ogg typographic display serif, organic calligraphic swashes, dynamic asymmetry` |
-| **Roslindale** | Đậm chất New York Times, nét dọc cực dày kết hợp nét ngang mảnh dẻ. | Thông điệp cảnh báo, Bẫy tài chính, Lời nhắc thức tỉnh. | `Roslindale Victorian-inspired high-contrast display serif, bold punchy rhythm` |
-| **SangBleu (Kingdom/Empire)** | Đỉnh cao nhận diện thương hiệu Thụy Sĩ/Pháp, góc cạnh sắc bén. | Quản lý gia sản, VIP Wealth Management, Khẳng định vị thế. | `SangBleu Kingdom sharp luxury serif, razor precision, architectural elegance` |
-| **Recoleta** | Nét hoài niệm thập niên 70, bo cong tròn trịa ấm áp nhưng trang trọng. | Gia đình hạnh phúc, Quỹ học vấn cho con, Kỷ niệm thanh xuân. | `Recoleta retro-modern serif, soft organic rounded terminals, inviting warmth` |
-| **Voyage** | Lãng mạn, thanh thoát với các nét móc câu dài cuốn hút. | Hành trình cuộc đời, Chuyến đi an tâm, Tự do tài chính. | `Voyage romantic editorial serif, looping descenders, adventurous elegance` |
+| **Editorial New** | Tinh thần báo chí retro thập niên 90 đầy thời thượng. | Bìa tạp chí, bình luận văn hóa, lookbook. | `Editorial New magazine serif, 90s publication aesthetic` |
+| **Ogg** | Thư pháp hòa Roman Serif, nét cong phóng khoáng. | Poster triển lãm, thời trang sáng tạo, âm nhạc. | `Ogg display serif, organic calligraphic swashes, dynamic asymmetry` |
+| **Roslindale** | Nhịp điệu dồn nén, nét dọc dày bắt mắt trên thumbnail. | Tiêu đề cảnh báo, báo chí điều tra, phim tài liệu. | `Roslindale high-contrast display serif, punchy editorial rhythm` |
+| **SangBleu (Kingdom / Empire)** | Góc cạnh sắc ngọt chuẩn thiết kế Thụy Sĩ. | Bảo tàng đương đại, kiến trúc, đồng hồ/công nghệ. | `SangBleu sharp display serif, razor precision, architectural poise` |
+| **Recoleta** | Bo tròn hoài niệm thập niên 70, ấm áp gần gũi. | Tiệm bánh, cà phê rang xay, podcast, lifestyle. | `Recoleta retro-modern serif, soft rounded terminals, warm nostalgia` |
+| **Voyage** | Nét móc câu dài lãng mạn và bay bổng. | Du lịch, âm nhạc indie, truyện ngắn. | `Voyage romantic editorial serif, sweeping descenders, lyrical grace` |
 
----
-
-### Nhóm 3: Expressive Calligraphy & Signature Scripts (Chữ Ký Tay & Cảm Xúc Con Người)
-*Đặc trưng:* Nét bút lông, mực nước hoặc bút máy lả lướt, mang lại cảm giác chân thực của một chuyên gia ký tên bảo chứng cho giải pháp.
-
-| Tên Font | Đặc Điểm Nhận Diện | Phù Hợp Cho Vị Trí / Phong Cách | Từ Khóa Prompt AI Kích Hoạt |
+### Nhóm 3: Calligraphy & Expressive Handwritten Scripts (Thư Pháp & Viết Tay Cảm Xúc)
+| Tên Font | Đặc Điểm Nhận Diện | Phù Hợp Cho Chủ Đề | Từ Khóa Prompt AI |
 | :--- | :--- | :--- | :--- |
-| **Parisian Script / Great Vibes** | Nét uốn lượn cổ điển quý tộc châu Âu, góc nghiêng 15°. | Dòng cảm xúc nối nhịp giữa 2 dòng tiêu đề, Chữ ký cố vấn. | `Parisian cursive script, flowing organic loops, aristocratic European penmanship` |
-| **Amsterdam** | Phong cách bút lông cọ mềm hiện đại, nét đậm nhạt tự do. | Chữ ký cá nhân "Tiến", Điểm nhấn cảm xúc phụ. | `Amsterdam modern brush calligraphy, expressive ink strokes, casual elegance` |
-| **Brittany Signature** | Chữ ký doanh nhân tối giản, nét mỏng, tốc độ ký nhanh và dứt khoát. | Khối chữ ký cố vấn tài chính chuyên nghiệp, chuẩn mực. | `Brittany minimalist executive signature script, clean monoline pen strokes` |
-| **Creattion Demo** | Nét mực nước có độ xước tự nhiên, chân thực như ký trên giấy Dó. | Chữ ký nghệ thuật, Dấu ấn cá nhân cao cấp. | `Organic handwritten fountain pen signature with ink texture and natural pressure variation` |
-| **Modern Vietnamese Brush** | Phong cách thư pháp tân thời Á Đông, uyển chuyển mà mạnh mẽ. | Các chủ đề Di sản, Gia đình truyền thống, Tết & Năm mới. | `Modern Vietnamese brush calligraphy, balanced Eastern elegance, rhythmic strokes` |
+| **Parisian Script / Great Vibes** | Nét uốn lượn cổ điển góc nghiêng ~15°. | Dòng nối nhịp giữa hai tầng tiêu đề, thiệp nghệ thuật. | `Parisian cursive script, flowing organic loops, classic penmanship` |
+| **Amsterdam** | Bút lông cọ mềm hiện đại, đậm nhạt tự nhiên. | Ghi chú cảm xúc, bao bì thủ công, chữ ký tác giả (khi được yêu cầu). | `Modern brush calligraphy, expressive ink strokes, organic rhythm` |
+| **Brittany Signature** | Nét bút mảnh tốc độ nhanh, tối giản và dứt khoát. | Phụ đề tinh tế, nhãn nghệ thuật. | `Minimalist monoline signature script, clean flowing pen strokes` |
+| **Modern Vietnamese Brush** | Thư pháp tân thời Á Đông uyển chuyển, mạnh mẽ. | Chủ đề Tết, di sản Việt Nam, võ thuật, trà đạo. | `Modern Vietnamese brush calligraphy, rhythmic Eastern strokes` |
 
----
-
-### Nhóm 4: Swiss, Neo-Grotesque & Geometric Sans (Hiện Đại Quốc Tế, Vững Chãi, Minh Bạch)
-*Đặc trưng:* Hình học chuẩn xác, nét thẳng dứt khoát, không chân, tạo cảm giác minh bạch, chuyên nghiệp và vững vàng về mặt tổ chức.
-
-| Tên Font | Đặc Điểm Nhận Diện | Phù Hợp Cho Vị Trí / Phong Cách | Từ Khóa Prompt AI Kích Hoạt |
+### Nhóm 4: Swiss, Neo-Grotesque & Geometric Sans (Hiện Đại, Tối Giản, Minh Bạch)
+| Tên Font | Đặc Điểm Nhận Diện | Phù Hợp Cho Chủ Đề | Từ Khóa Prompt AI |
 | :--- | :--- | :--- | :--- |
-| **Neue Haas Grotesk / Helvetica Now** | Chuẩn mực vàng đồ họa thế giới, trung tính, uy tín tuyệt đối. | Dòng phụ giải thích, Khối định danh cố vấn, Nhãn thông tin. | `Neue Haas Grotesk Swiss typography, neutral clarity, pristine baseline grid` |
-| **Futura PT** | Hình học Bauhaus thuần khiết (chữ O tròn trịa, chữ A tam giác nhọn). | Khẩu hiệu ngắn, Tiêu đề hiện đại, Đồ họa tài chính tối giản. | `Futura PT geometric sans, pure Bauhaus geometry, sharp apexes and circular curves` |
-| **Gilroy / Mont** | Geometric Sans đương đại cực dày ở bản Black/Heavy, rất khỏe khoắn. | Con số quyền lợi lớn, Từ khóa hành động, Tên sản phẩm. | `Gilroy Heavy modern geometric sans, robust bold geometry, tight tracking` |
-| **Inter / Inter Tight** | Tối ưu hiển thị màn hình di động, đọc cực rõ ở cỡ chữ 7-9pt. | Khối thông tin liên hệ: Tên, Chức danh, SĐT, Số hợp đồng. | `Inter Tight micro sans-serif, high legibility, crisp screen typography` |
-| **Cabinet Grotesk** | Nét dứt khoát với các góc cắt gọt đặc biệt, cá tính và độc lập. | Chủ đề bẫy tài chính, Lời cảnh tỉnh, Tư duy đột phá. | `Cabinet Grotesk quirky sans, distinctive angular cuts, bold contemporary voice` |
-| **General Sans** | Đĩnh đạc, cân bằng thị giác, cấu trúc công sở cao cấp. | Báo cáo tài chính gia đình, Biểu đồ quyền lợi, Infographic. | `General Sans balanced corporate grotesque, solid structural integrity` |
+| **Neue Haas Grotesk / Helvetica Now** | Chuẩn mực lưới Swiss trung tính và rõ ràng tuyệt đối. | Triển lãm thiết kế, công nghệ, infographic đô thị. | `Neue Haas Grotesk Swiss typography, pristine grid clarity` |
+| **Futura PT** | Hình học Bauhaus thuần khiết (O tròn, A nhọn). | Kiến trúc, poster du lịch retro, sản phẩm công nghiệp. | `Futura PT geometric sans, pure Bauhaus geometry, crisp apexes` |
+| **Gilroy / Mont** | Geometric Sans bản Heavy rất khỏe khoắn, bắt mắt. | Chiến dịch xã hội, thể thao, số liệu lớn. | `Gilroy Heavy geometric sans, bold sturdy weight, tight tracking` |
+| **Inter / Inter Tight** | Đọc siêu rõ ở kích thước nhỏ trên màn hình di động. | Nhãn chú thích UI, thông số sản phẩm, subhead. | `Inter Tight micro sans-serif, crisp screen legibility` |
+| **Cabinet Grotesk** | Góc cắt gọt cá tính, trẻ trung và độc lập. | Âm nhạc điện tử, sự kiện sáng tạo, tạp chí trẻ. | `Cabinet Grotesk sans, distinctive angular cuts, contemporary voice` |
 
----
-
-### Nhóm 5: Technical Micro & Financial Monospace (Chuẩn Xác Số Liệu & Bảo Chứng)
-*Đặc trưng:* Khoảng cách ký tự đều đặn như máy đánh chữ kỹ thuật số, tạo độ tin cậy về mặt số liệu thực tế.
-
-| Tên Font | Đặc Điểm Nhận Diện | Phù Hợp Cho Vị Trí / Phong Cách | Từ Khóa Prompt AI Kích Hoạt |
+### Nhóm 5: Technical Micro & Monospace (Dữ Liệu & Kỹ Thuật Chính Xác)
+| Tên Font | Đặc Điểm Nhận Diện | Phù Hợp Cho Chủ Đề | Từ Khóa Prompt AI |
 | :--- | :--- | :--- | :--- |
-| **GT America Mono** | Giao thoa giữa Swiss Grotesk và máy đánh chữ Mỹ. | Thẻ tag ngày tháng, Mã hợp đồng, Con số viện phí. | `GT America Mono technical typeface, typewriter precision, structured metadata` |
-| **Space Mono** | Hình học cơ học tương lai, cá tính mạnh. | Badge Quý 4, Nhãn cảnh báo rủi ro, Chỉ số tăng trưởng. | `Space Mono retro-futuristic monospace, geometric rhythm, clean micro-label` |
-| **DM Mono / Roboto Mono** | Sạch sẽ, dễ đọc ở kích thước siêu nhỏ. | Chi tiết phân cấp quyền lợi, Chú thích số liệu. | `Clean minimal monospace code font, hairline data badge` |
+| **GT America Mono** | Giao thoa Swiss Grotesk và máy chữ kỹ thuật. | Tem nhãn, thông số máy ảnh/cà phê, dữ liệu khoa học. | `GT America Mono technical typeface, structured metadata` |
+| **Space Mono** | Hình học cơ học mang hơi hướng khoa học viễn tưởng. | Poster tech, âm thanh tổng hợp, bản đồ đô thị. | `Space Mono geometric monospace, crisp micro-label` |
+| **JetBrains Mono / DM Mono** | Sạch sẽ, sắc nét ở cỡ siêu nhỏ. | Bản vẽ 3D CAD exploded-view, UI widget. | `Clean minimal technical monospace font, hairline data badge` |
 
----
-
-### Nhóm 6: 3D Beveled Metallic & Industrial Heritage Display (Chữ Khối Kim Loại 3D Vát Cạnh & Chạm Khắc Trống Đồng)
-*Đặc trưng:* Dáng chữ in hoa cao (Tall Condensed), đổ khối 3D kim loại mạ vàng chải bóng (Brushed Chrome Gold), vát cạnh 45 độ (Beveled edges), rãnh chìm có vân sọc kim loại phản quang (Inline grooved detailing). Mang lại cảm giác vừa vương giả vừa hiện đại, công nghiệp và đồ sộ.
-
-| Tên Font | Đặc Điểm Nhận Diện | Phù Hợp Cho Vị Trí / Phong Cách | Từ Khóa Prompt AI Kích Hoạt |
+### Nhóm 6: 3D Beveled Metallic & Architectural Relief (Chữ Khối Kim Loại & Chạm Khắc)
+| Tên Font | Đặc Điểm Nhận Diện | Phù Hợp Cho Chủ Đề | Từ Khóa Prompt AI |
 | :--- | :--- | :--- | :--- |
-| **3D Chrome Gold Inline Bevel** | Viền mạ vàng bóng bẩy, lòng rãnh chìm vân sọc phản quang. | Hero Headline "MADE IN VIETNAM", Poster âm nhạc di sản, Đại sự kiện. | `3D heavy beveled chrome-gold metallic display typography, reflective double-chiseled inline grooves, sculpted golden letters` |
-| **Copperplate Gothic Heavy 3D** | Chân chữ siêu nhỏ dứt khoát, khối 3D vàng đồng dập nổi. | Khẳng định bản sắc, Tuyên ngôn di sản, Lễ kỷ niệm cấp cao. | `Copperplate Gothic heavy 3D golden embossed type, sharp micro-serifs, monumental metallic relief` |
-| **Druk Wide / Compact 3D** | Bề ngang cực hẹp hoặc cực rộng, tạo sức ép thị giác choáng ngợp. | Dự án bom tấn, MV lịch sử, Chiến dịch tự hào dân tộc. | `Druk Wide 3D polished brass block typography, intense specular edge gleams, bold industrial weight` |
+| **3D Chrome Gold Inline Bevel** | Vát cạnh 45° kép, rãnh chìm phản quang kim loại. | Poster âm nhạc, sự kiện văn hóa lớn, key art sử thi. | `3D beveled chrome-gold metallic display typography, inline grooves` |
+| **Copperplate Heavy 3D** | Chân nhỏ sắc gọn, khối đồng dập nổi uy lực. | Tuyên ngôn di sản, bảo vật, kỷ niệm chương. | `Copperplate heavy 3D bronze embossed type, monumental relief` |
+| **Druk Wide / Compact 3D** | Bề ngang cực hẹp hoặc cực rộng, sức ép thị giác mạnh. | Phim bom tấn, festival âm nhạc, thể thao. | `Druk Wide 3D brushed brass block typography, specular gleams` |
 
----
-
-### Nhóm 7: Imperial Chiseled Heritage Serifs (Serif Điêu Khắc Cung Đình & Tôn Vinh Dấu Tiếng Việt)
-*Đặc trưng:* Phong cách Didone hoàng gia với độ tương phản nét thanh nét đậm cực hạn, chân chữ sắc bén như dao cạo chạm trổ trên đá quý. Hệ thống dấu tiếng Việt được trau chuốt thanh tao, không dính thân chữ, màu kem ngà ánh xanh ngọc lục bảo.
-
-| Tên Font | Đặc Điểm Nhận Diện | Phù Hợp Cho Vị Trí / Phong Cách | Từ Khóa Prompt AI Kích Hoạt |
+### Nhóm 7: Imperial Chiseled Vietnamese Serifs (Serif Tôn Vinh Dấu Tiếng Việt)
+| Tên Font | Đặc Điểm Nhận Diện | Phù Hợp Cho Chủ Đề | Từ Khóa Prompt AI |
 | :--- | :--- | :--- | :--- |
-| **Bodoni Poster Imperial** | Nét đậm quyền lực, nét thanh mảnh mai, mang khí chất cung đình. | Tiêu đề "TRỐNG ĐỒNG ĐÔNG SƠN", Bảo vật di sản kim hoàn, Tích sản gia tộc. | `Imperial chiseled heritage serif typography, Bodoni Poster elegance, refined Vietnamese diacritics, ivory-sage cream finish` |
-| **Didot Vietnamese Refined** | Thanh lịch tột bậc, dấu sắc/huyền/hỏi được gọt góc 30 độ như lưỡi kiếm. | Quà tặng mạ vàng 24K, Thương hiệu gia sản truyền thừa. | `Didot refined luxury serif with sculpted Vietnamese diacritical marks, hairline serifs, imperial jade harmony` |
-| **Playfair Display SC** | Small Caps quý phái, dáng dấp đồng thau cổ điển phương Tây hòa Á Đông. | Vinh danh lãnh đạo, Trụ cột trường tồn, Kỷ vật thời gian. | `Playfair Display small caps, classical chiseled stone capitals, warm gold patina` |
+| **Bodoni Poster Imperial** | Dấu tiếng Việt gọt tỉa thanh mảnh, không dính thân chữ. | Poster văn hóa Việt, sách nghệ thuật, trà gốm. | `Chiseled heritage serif typography, refined Vietnamese diacritics` |
+| **Didot Vietnamese Refined** | Dấu sắc/huyền/hỏi vát góc sắc sảo trên nền tối hoặc giấy dó. | Triển lãm mỹ thuật, sân khấu truyền thống. | `Didot luxury serif with sculpted Vietnamese diacritical marks` |
 
----
-
-### Nhóm 8: Haute-Couture Porcelain & Ultra-Light Editorial Serifs (Serif Gốm Sứ & Thời Thượng Tối Cao)
-*Đặc trưng:* Thân chữ siêu mỏng thanh tơ (Hairline / Ultralight), dãn cách ký tự cực rộng (extreme letter-spacing), chân chữ mảnh như dao gọt, lơ lửng trong không gian âm đen tuyền tuyệt đối. Tạo cảm giác bảo tàng mỹ thuật danh giá nhất thế giới.
-
-| Tên Font | Đặc Điểm Nhận Diện | Phù Hợp Cho Vị Trí / Phong Cách | Từ Khóa Prompt AI Kích Hoạt |
+### Nhóm 8: Ultra-Light Porcelain & Museum Serifs (Tối Giản Bảo Tàng)
+| Tên Font | Đặc Điểm Nhận Diện | Phù Hợp Cho Chủ Đề | Từ Khóa Prompt AI |
 | :--- | :--- | :--- | :--- |
-| **SangBleu Empire Hairline** | Đỉnh cao nhận diện thương hiệu Thụy Sĩ, đường nét sắc ngọt lạnh lùng. | Thương hiệu "CHU DAU Royal Ceramics", Triển lãm gốm cổ, Nghệ thuật siêu thực. | `SangBleu Empire hairline display serif, razor-thin vertical strokes, ultra-wide tracking, obsidian void float` |
-| **Canela Light Editorial** | Chữ không chân vuốt nhọn ở đầu như tạc từ đá cẩm thạch. | Tác phẩm nghệ thuật thủ công, Trà đạo, Mỹ nghệ hoàng gia. | `Canela Light sculptured typeface, delicate stone-chiseled terminals, ethereal bone-white elegance` |
-| **Saol Display Ultralight** | Lãng mạn, thanh tao, biến hóa từ thư pháp châu Âu thế kỷ 19. | Tinh hoa nghệ thuật dân tộc, Tác phẩm sưu tập độc bản. | `Saol Display ultralight high-fashion serif, poetic high contrast, museum catalog typography` |
+| **SangBleu Empire Hairline** | Thân chữ siêu mảnh như sợi tơ, tracking cực rộng. | Triển lãm gốm, nhiếp ảnh nghệ thuật, nước hoa. | `Hairline display serif, razor-thin strokes, ultra-wide tracking` |
+| **Saol Display Ultralight** | Thanh tao, tương phản cao chuẩn catalog bảo tàng. | Thời trang, sách ảnh, gốm men rạn. | `Ultralight poetic display serif, museum catalog typography` |
+
+### Nhóm 9: Brutalist, Anti-Design & Experimental Display (Phá Cách & Thử Nghiệm)
+| Tên Font | Đặc Điểm Nhận Diện | Phù Hợp Cho Chủ Đề | Từ Khóa Prompt AI |
+| :--- | :--- | :--- | :--- |
+| **Stretched / Variable Neo-Brutalist** | Kéo giãn chiều ngang cực đại hoặc nén dẹt bất quy tắc. | Poster nhạc điện tử, triển lãm avant-garde, Rave/Club. | `Brutalist stretched grotesque display type, extreme horizontal tension` |
+| **Modular Pixel & Acid Matrix** | Ghép từ mô-đun hình học vỡ lưới, chống đối xứng. | Đồ họa thử nghiệm, thời trang avant-garde, festival. | `Experimental modular matrix display typography, anti-design grid` |
+| **Distorted Kinetic Liquid Type** | Dòng chữ uốn sóng hoặc biến dạng quang học qua kính. | Bìa album nhạc, nghệ thuật thị giác đương đại. | `Kinetic distorted liquid typography, optical glass refraction` |
+
+### Nhóm 10: Indie, Streetwear, Grunge & Zine Hand-Lettering (Đường Phố & Zine Độc Lập)
+| Tên Font | Đặc Điểm Nhận Diện | Phù Hợp Cho Chủ Đề | Từ Khóa Prompt AI |
+| :--- | :--- | :--- | :--- |
+| **Sharpie / Marker Zine Scrawl** | Nét bút dạ vẽ tay thô ráp trên giấy photocopy/bìa carton. | Zine độc lập, rock/punk gig, triển lãm đường phố. | `Raw hand-scrawled marker zine lettering, photocopied ink grit` |
+| **Distressed Stencil & Risograph** | Chữ khuôn đục lỗ hoặc in chồng lệch màu Riso hạt mực. | Thời trang streetwear, cà phê specialty, trượt ván. | `Distressed stencil screenprint typography, misregistered risograph ink` |
+| **Gothic / Neo-Blackletter Street** | Nét gãy góc nhọn gai góc pha hiện đại. | Thời trang đường phố, xe độ, nhạc hip-hop/metal. | `Modern neo-blackletter streetwear typography, sharp angular ink` |
+
+### Nhóm 11: Retro, Psychedelic & Mid-Century Pop (Hoài Cổ & Rực Rỡ Thập Niên 60–70)
+| Tên Font | Đặc Điểm Nhận Diện | Phù Hợp Cho Chủ Đề | Từ Khóa Prompt AI |
+| :--- | :--- | :--- | :--- |
+| **Psychedelic Bubble / Art Nouveau Revival** | Đường cong lỏng uyển chuyển lấp đầy khung hình kiểu thập niên 60. | Festival âm nhạc, bia thủ công, poster vinyl. | `1960s psychedelic groovy bubble lettering, undulating organic curves` |
+| **Mid-Century Atomic Slab / Script** | Chữ chân vuông khối khỏe kết hợp brush script thập niên 50. | Quán ăn retro, bao bì bánh kẹo, xe cổ. | `Mid-century atomic display slab and vintage signage brush script` |
+| **Cassandre Streamline Deco** | Chữ hình học Art Deco thanh mảnh hai nét song song. | Poster du lịch cổ điển, khách sạn, hàng không. | `1930s Art Deco streamlined geometric display capitals, inline detailing` |
+
+### Nhóm 12: Sci-Fi, Cyber-UI & Kinetic Modular (Tương Lai & Giao Diện Số)
+| Tên Font | Đặc Điểm Nhận Diện | Phù Hợp Cho Chủ Đề | Từ Khóa Prompt AI |
+| :--- | :--- | :--- | :--- |
+| **Micro-HUD Telemetry Sans** | Nét mảnh kỹ thuật kết hợp khung ngắm, tọa độ và mã vạch. | Game sci-fi, sản phẩm phần cứng, phim viễn tưởng. | `Futuristic HUD telemetry typography, micro coordinates, crisp vector hairlines` |
+| **Mecha Extended Technic** | Chữ rộng góc vát 45° mạnh mẽ kiểu công nghiệp robot. | Mecha/anime, esports, công nghệ AI/robotics. | `Wide-stance mecha industrial display font, 45-degree chamfered corners` |
+| **Holographic Chromatic Type** | Chữ phát sáng nhẹ với tán sắc lăng kính hoặc scanline CRT. | Synthwave, cyberpunk đêm mưa, MV âm nhạc. | `Luminous holographic display typography, subtle chromatic aberration, CRT scanlines` |
 
 ---
 
-## 2. MƯỜI MỘT CÔNG THỨC PHỐI FONT THƯỢNG LƯU (11 ELITE PAIRING FORMULAS)
+## 2. MƯỜI HAI CÔNG THỨC PHỐI CHỮ ĐA THỂ LOẠI
 
-### Formula 1: THE MONUMENTAL CONTRAST (Di Sản Vương Giả — Đã chứng minh hiệu quả ⭐)
-- **Dẫn nhập:** Didot / Bodoni High-Fashion Serif (Màu Deep Pine Green `#0B3B24`).
-- **Từ khóa chính (Hero):** Trajan Pro / Cinzel 3D Beveled Champagne Gold Metallic (Phóng to gấp 2.5x, vát cạnh kim loại, sáng bóng).
-- **Dòng phụ:** Humanist Italic (Baskerville/Playfair Italic) hoặc Inter Tight.
-- **Badge:** Micro All-caps kẹp giữa 2 vạch chỉ vàng champagne 0.5pt.
-
-### Formula 2: THE MODERN ARCHITECTURAL DUO (Kiến Trúc Tối Giản Hiện Đại)
-- **Từ khóa chính:** Gilroy Heavy / Neue Haas Grotesk Bold (Viết hoa toàn bộ, nét siêu dày, tracking -0.02em).
-- **Từ bổ trợ:** Ogg Italic hoặc Canela Serif thanh mảnh tương phản trực tiếp.
-- **Dòng phụ:** GT America Mono 8pt.
-
-### Formula 3: THE VOGUE EDITORIAL COVER (Bìa Tạp Chí Sang Trọng)
-- **Dòng 1:** Editorial New Serif (Cỡ chữ cực lớn, nét dọc dày, nét ngang tơ mảnh).
-- **Dòng 2 (Nối nhịp):** Parisian Cursive Script (Chữ viết tay nghiêng lả lướt vắt ngang chân dòng 1).
-- **Dòng 3:** Futura Bold dập phẳng hoặc Canela Display.
-
-### Formula 4: THE SWISS DATA & WEALTH SYSTEM (Đồ Họa Dữ Liệu Tài Chính Chuẩn Xác)
-- **Hero Number / Số tiền lớn:** Điêu khắc khối 3D kim loại mạ vàng hoặc Gilroy Heavy khổng lồ.
-- **Tên quyền lợi:** Neue Haas Grotesk Medium.
-- **Mã định danh & Metadata:** Space Mono / GT America Mono trong chip kính mờ (Frosted glass pill).
-
-### Formula 5: THE EMPATHETIC LIFE-STORY (Tự Sự Gia Đình Ấm Áp)
-- **Tiêu đề:** Recoleta Bold hoặc Playfair Display (Ấm áp, hoài niệm, thân thiện).
-- **Lời tự sự:** Garamond Italic nhẹ nhàng.
-- **Chữ ký cố vấn:** Amsterdam Brush Script màu xanh ngọc bích.
-
-### Formula 6: THE QUIET LUXURY MINIMALIST (Tối Giản Thầm Lặng)
-- **Tiêu đề duy nhất:** Canela Display hoặc Didot Regular (Cỡ vừa, không cần 3D, thanh mảnh tinh khiết).
-- **Khoảng trắng (Negative Space):** Chiếm tới 65% diện tích poster.
-- **Nhận diện:** Brittany Signature siêu mảnh ở góc dưới bên phải.
-
-### Formula 7: THE POWER PROCLAMATION (Tuyên Ngôn Quyền Lực & Cảnh Tỉnh)
-- **Headline:** Roslindale Display hoặc Cinzel Bold màu đen tuyền hoặc xanh sẫm.
-- **Điểm nhấn màu:** 1 từ duy nhất đổ màu vàng Champagne hoặc đỏ cam đất nung (Terracotta).
-- **Dòng phụ:** Helvetica Now Light canh lề trái thẳng tắp.
-
-### Formula 8: THE ASIAN HERITAGE BLEND (Hòa Sắc Di Sản Á Đông & Hiện Đại)
-- **Tiêu đề chính:** Didot Serif kết hợp chữ Thư Pháp Tân Thời uốn lượn mềm mại.
-- **Chất liệu chữ:** Dập chìm ép kim nhũ vàng (Hot foil stamped) trên nền giấy Dó hoặc đá cẩm thạch.
-- **Khối thông tin:** Sans-serif tối giản quốc tế.
-
-### Formula 9: THE HEROIC DRAGON & DONG SON 3D MONUMENT (Đại Hào Quang Rồng Vàng & Trống Đồng 3D)
-- **Hero Headline:** 3D Beveled Chrome Gold Display có rãnh vân kim loại phản quang (phóng đại 3x, viết HOA, neo trên đường chân trời đồng lúa).
-- **Dòng nghệ sĩ / Tác giả:** Modern Geometric Sans-serif in hoa, tracking +0.15em, màu vàng ngà, kết nối bằng dấu "x" thanh mảnh.
-- **Metadata / Lịch phát sóng:** Căn giữa cân đối, biểu tượng sao Đông Sơn phân cách, số giờ định dạng sắc sảo.
-- **Thanh đối tác (Sponsor Bar):** Dải logo trắng tối giản trải ngang đáy poster.
-
-### Formula 10: THE IMPERIAL GOLD & EMERALD PEDESTAL (Bảo Vật Hoàng Kim Trên Bệ Sương Bích Ngọc)
-- **Tiêu đề chính:** Imperial Chiseled Heritage Serif (Bodoni/Didot) 2 dòng đối xứng tuyệt đối, dấu tiếng Việt tinh xảo, màu kem ngà ánh xanh ngọc.
-- **Họa tiết bổ trợ:** Cặp chim Lạc Đông Sơn nét vẽ line-art màu vàng champagne sải cánh đối xứng ngay dưới chữ.
-- **Logo đỉnh đầu:** Biểu tượng tối giản thanh mảnh đặt trên đỉnh cao nhất.
-- **Thông số kỹ thuật:** Swiss Sans-serif (Inter/Helvetica) phân cấp nhãn in đậm và thông số chữ thường thanh nhã căn giữa đáy ảnh.
-
-### Formula 11: THE OBSIDIAN PORCELAIN POETRY (Thơ Ca Gốm Sứ Trên Hư Không Đen Tuyền)
-- **Hero Brand Name:** Haute-Couture Hairline Serif (SangBleu/Didot Hairline) siêu mảnh, dãn cách chữ cực rộng (+0.25em), màu ngà hoàng gia bồng bềnh trong 45% không gian âm đen tuyền.
-- **Sub-Brand / Category:** Classic Transitional Serif Italic thanh thoát đặt ngay bên dưới.
-- **Độ tương phản:** Đen tuyệt đối 0 Lux làm nổi bật nét chữ thanh tơ và màu men lam coban.
+1. **The Monumental Heritage Contrast:** Bodoni/Didot dẫn nhập + 3D Beveled Gold Display phóng đại + phụ đề Sans-serif sạch. *(Phù hợp văn hóa, sân khấu, sử thi.)*
+2. **The Swiss Architectural Grid:** Gilroy Heavy hoặc Neue Haas Grotesk Bold viết hoa nén chặt + Ogg Italic đối lập mềm mại + GT America Mono chú thích góc. *(Phù hợp kiến trúc, thiết kế công nghiệp.)*
+3. **The Editorial Magazine Cover:** Editorial New Serif cỡ lớn + Parisian Cursive Script vắt ngang chân chữ + Futura Bold phụ đề. *(Phù hợp bìa tạp chí thiết kế, ấn phẩm nghệ thuật, tĩnh vật cao cấp.)*
+4. **The Brutalist Festival Collision:** Stretched Neo-Brutalist Display phủ gần kín biên + Space Mono chạy dọc lề xoay 90° + tem nhãn photocopy. *(Phù hợp festival âm nhạc, triển lãm nghệ thuật trẻ.)*
+5. **The Indie Zine & Streetwear Grit:** Distressed Risograph Sans lệch màu 2 lớp + Sharpie Hand-Scrawl viết tay + khung tem mã vạch thô. *(Phù hợp streetwear, quán cà phê độc lập, indie rock.)*
+6. **The Warm Artisan Storytelling:** Recoleta Bold hoài niệm + Garamond Italic thân thiện + nhãn viết tay mực nâu. *(Phù hợp tiệm bánh, nông sản, sách đời sống.)*
+7. **The Quiet Obsidian Minimalism:** Hairline Serif (SangBleu / Canela Light) tracking rộng (`+0.25em`) nổi trên 60%+ nền tối hoặc giấy mộc thoáng. *(Phù hợp gốm sứ, nước hoa, nhiếp ảnh tĩnh vật.)*
+8. **The 1970s Vinyl & Cafe Groove:** Psychedelic Bubble Display uốn cong + Futura Condensed phụ đề + badge năm phát hành dạng con dấu. *(Phù hợp vinyl album, bia thủ công, ẩm thực retro.)*
+9. **The Cyber-HUD & Mecha System:** Mecha Extended Technic vát cạnh + Micro-HUD Telemetry Sans + đường gióng mảnh và tọa độ kỹ thuật. *(Phù hợp game, AI/robotics, esports.)*
+10. **The Cinema Title Card:** Trajan Pro hoặc Roslindale chữ nhỏ căn giữa giữa khoảng âm rộng lớn + chữ phụ tracking cực rộng (`+0.35em`). *(Phù hợp poster phim điện ảnh, phim tài liệu.)*
+11. **The Technical CAD Cutaway:** Inter Display Bold cho tên sản phẩm + JetBrains Mono nối leader-line mảnh tới từng chi tiết đánh số `01–05`. *(Phù hợp phần cứng, đồng hồ cơ, kiến trúc mặt cắt.)*
+12. **The Oriental Botanical Poetry:** Bodoni Vietnamese Refined với dấu sắc vát gọn + một chữ số hoặc ký tự nhấn màu quả chín + Modern Vietnamese Brush nhẹ nhàng. *(Phù hợp trà đạo, tranh màu nước, hình nền tĩnh vật.)*
 
 ---
 
-## 3. NGUYÊN TẮC THIẾT KẾ KHỐI CHỮ KÝ & LIÊN HỆ ĐỒNG BỘ (SIGNATURE LOCKUP)
+## 3. CHỮ TIẾNG VIỆT SỐNG BẰNG NANO BANANA 3 (`svg_layering`)
 
-Theo yêu cầu chính thức, khối chữ ký không bao giờ được đặt trơ trọi một mình:
-
-```
-[CỤM NHẬN DIỆN THỐNG NHẤT 4 TẦNG (THE 4-TIER COHESIVE STACK) - RECOMMENDED]
-
-                       / Tiến /     ◄── [Dòng 1: Chữ ký tay nghệ thuật, mực xanh ngọc hoặc vàng lá]
-                   Dương Quang Tiến ◄── [Dòng 2: Font Swiss Sans-serif Semi-bold]
-          Trưởng nhóm kinh doanh    ◄── [Dòng 3: Font Regular thanh lịch]
-                        Manulife    
-                    0935 074 268    ◄── [Dòng 4: Font Monospace hoặc Clean Sans rõ nét]
-```
-
-* **Vị trí chuẩn:** Đặt trọn vẹn cả cụm ở **góc âm bên phải (Bottom-Right)**, **góc âm bên trái (Bottom-Left)** hoặc **chính giữa đáy**, cách mép ảnh an toàn 8–10%. Tuyệt đối **CẤM ĐƯỜNG KẺ CẮT ĐÔI TRANG** chia cắt bố cục poster.
-* **Đầy đủ 4 thành tố bất biến:**
-  1. Chữ ký viết tay: `"Tiến"`
-  2. Họ và tên: `Dương Quang Tiến`
-  3. Chức danh & Tổ chức: `Trưởng nhóm kinh doanh Manulife`
-  4. Số điện thoại chính thức: `0935 074 268`
+Khi thiết kế poster hoặc đồ họa có nhiều chữ tiếng Việt cần độ chính xác tuyệt đối và khả năng chỉnh sửa từng câu sau khi tạo:
+- Dùng chế độ **`svg_layering`** của **Nano Banana 3 (`gemini-nano-banana-3`)** trên `v1beta` (`thinking_level` `"medium"` hoặc `"high"`):
+  ```bash
+  gemini-api image "<prompt>" -m gemini-nano-banana-3 --task svg_layering --thinking-level high --out "jobs/<PROJECT_NAME>/poster.svg"
+  ```
+- Đầu ra gồm cả bản xem trước PNG và file `.svg` chứa các nhóm `<g>` cùng thẻ `<text>` chỉnh sửa trực tiếp được — giúp bạn đổi copy tiếng Việt, căn lại khoảng cách hoặc đổi màu chữ ngay trong trình duyệt/Figma/Illustrator mà không phải render lại từ đầu.

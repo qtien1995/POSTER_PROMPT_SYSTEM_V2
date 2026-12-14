@@ -1,0 +1,176 @@
+[
+  {
+    "id": 1,
+    "slug": "dna_001_vietnam_woodcut_silk_relief",
+    "title": "Phù Điêu Gỗ & Dải Lụa S-Curve 3 Tầng",
+    "file": "library/dna/images/dna_001_vietnam_woodcut_silk_relief.jpg",
+    "dna_file": "library/dna/cards/dna_001_vietnam_woodcut_silk_relief.md",
+    "dna_role": "layout",
+    "ai_generated": true,
+    "medium": "woodcut_relief",
+    "has_stylized_character": false,
+    "source_url": null,
+    "tags": [
+      "s_curve",
+      "relief",
+      "heritage",
+      "vertical",
+      "3_tier"
+    ],
+    "axes": [
+      "layout",
+      "composition",
+      "typography"
+    ],
+    "notes": "DNA bố cục S-Curve 3 tầng kể chuyện + khoảng thở góc trên trái. Ảnh gốc tạo bởi AI nên chỉ học lưới bố cục, kết hợp vật liệu giấy cắt/khắc gỗ thật.",
+    "width": 576,
+    "height": 1024,
+    "format": "JPEG",
+    "added_at": "2026-12-14T11:59:15Z"
+  },
+  {
+    "id": 2,
+    "slug": "dna_002_linocut_woodblock_print",
+    "title": "Tranh Khắc Gỗ Mộc Bản Trên Giấy Dó",
+    "file": "library/dna/images/dna_002_linocut_woodblock_print.jpg",
+    "dna_file": "library/dna/cards/dna_002_linocut_woodblock_print.md",
+    "dna_role": "layout",
+    "ai_generated": true,
+    "medium": "linocut",
+    "has_stylized_character": false,
+    "source_url": null,
+    "tags": [
+      "linocut",
+      "woodblock",
+      "printmaking",
+      "vertical",
+      "handmade_paper"
+    ],
+    "axes": [
+      "layout",
+      "typography",
+      "contrast"
+    ],
+    "notes": "DNA bố cục tranh khắc mộc bản khung chữ nhật + tiêu đề 3 tầng phía trên trên nền giấy dó mép xơ. Chỉ dùng làm DNA bố cục & tương phản.",
+    "width": 896,
+    "height": 1200,
+    "format": "JPEG",
+    "added_at": "2026-12-14T11:59:15Z"
+  },
+  {
+    "id": 3,
+    "slug": "dna_003_chu_dau_ceramics_crescent",
+    "title": "Sa Bàn Vầng Trăng Khuyết Bất Đối Xứng",
+    "file": "library/dna/images/dna_003_chu_dau_ceramics_crescent.png",
+    "dna_file": "library/dna/cards/dna_003_chu_dau_ceramics_crescent.md",
+    "dna_role": "layout",
+    "ai_generated": true,
+    "medium": "ceramic_diorama",
+    "has_stylized_character": false,
+    "source_url": null,
+    "tags": [
+      "crescent",
+      "asymmetric",
+      "dark_void",
+      "minimal_serif",
+      "square"
+    ],
+    "axes": [
+      "layout",
+      "negative_space",
+      "typography"
+    ],
+    "notes": "DNA bố cục vầng trăng khuyết chừa 45% không gian âm tối ở góc trên phải đặt chữ Hairline Serif. Không sao chép độ bóng CGI của ảnh gốc.",
+    "width": 1024,
+    "height": 1024,
+    "format": "PNG",
+    "added_at": "2026-12-14T11:59:16Z"
+  },
+  {
+    "id": 4,
+    "slug": "dna_004_lunar_serenity_flat_poster",
+    "title": "Vòng Tròn Neo Chữ & Kiến Trúc Tối Giản",
+    "file": "library/dna/images/dna_004_lunar_serenity_flat_poster.png",
+    "dna_file": "library/dna/cards/dna_004_lunar_serenity_flat_poster.md",
+    "dna_role": "layout",
+    "ai_generated": true,
+    "medium": "flat_illustration",
+    "has_stylized_character": false,
+    "source_url": null,
+    "tags": [
+      "circular_halo",
+      "minimal",
+      "serene",
+      "vertical",
+      "editorial_serif"
+    ],
+    "axes": [
+      "layout",
+      "negative_space",
+      "typography"
+    ],
+    "notes": "DNA bố cục vòng tròn sáng lớn phía trên neo cụm tiêu đề serif thanh thoát + cảnh kiến trúc tối giản phía dưới.",
+    "width": 685,
+    "height": 1024,
+    "format": "PNG",
+    "added_at": "2026-12-14T11:59:16Z"
+  },
+  {
+    "id": 5,
+    "slug": "dna_005_editorial_comic_timeline",
+    "title": "Tranh Nét Mực Báo Chí 3 Tầng Dọc (New Yorker)",
+    "file": "library/dna/images/dna_005_editorial_comic_timeline.png",
+    "dna_file": "library/dna/cards/dna_005_editorial_comic_timeline.md",
+    "dna_role": "layout",
+    "ai_generated": true,
+    "medium": "editorial_comic",
+    "has_stylized_character": true,
+    "source_url": null,
+    "tags": [
+      "comic",
+      "timeline",
+      "3_tier",
+      "linework",
+      "storytelling"
+    ],
+    "axes": [
+      "layout",
+      "storytelling",
+      "typography"
+    ],
+    "notes": "DNA bố cục 3 tầng dọc (25% tiêu đề / 50% chuỗi cột mốc ngang có bong bóng thoại / 25% câu chốt). Cho phép nhân vật vẽ tay tối giản 2D, bảng màu đổi linh hoạt theo thương hiệu.",
+    "width": 819,
+    "height": 1024,
+    "format": "PNG",
+    "added_at": "2026-12-14T11:59:17Z"
+  },
+  {
+    "id": 6,
+    "slug": "dna_006_modern_flat_vector_editorial",
+    "title": "Đồ Họa Phẳng 2D Hiện Đại 2 Tầng 40/60",
+    "file": "library/dna/images/dna_006_modern_flat_vector_editorial.png",
+    "dna_file": "library/dna/cards/dna_006_modern_flat_vector_editorial.md",
+    "dna_role": "layout",
+    "ai_generated": true,
+    "medium": "flat_vector",
+    "has_stylized_character": true,
+    "source_url": null,
+    "tags": [
+      "flat_2d",
+      "square",
+      "bold_headline",
+      "editorial",
+      "mobile_first"
+    ],
+    "axes": [
+      "layout",
+      "hierarchy",
+      "typography"
+    ],
+    "notes": "DNA bố cục 2 tầng vuông 1:1 (40% vùng chữ siêu đậm phía trên / 60% cụm minh họa viền mực phía dưới). Cho phép nhân vật vẽ tay tối giản 2D, bảng màu biến đổi theo từng job.",
+    "width": 1024,
+    "height": 1024,
+    "format": "PNG",
+    "added_at": "2026-12-14T11:59:17Z"
+  }
+]

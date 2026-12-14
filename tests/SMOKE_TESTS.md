@@ -1,88 +1,34 @@
-# V2 Smoke Tests
+# Tactile Craft & Visual DNA Studio V10.0 — Smoke Tests
 
-Run these after opening the workspace in Antigravity.
+Các kịch bản kiểm thử hành vi cốt lõi của V10.0 cho **Google Flow (Nano Banana 3)**.
 
-## TEST 01 — Simple idea → one prompt
-Input:
-`Thiết kế poster 4:5: bảo hiểm công ty là chiếc dù mượn.`
+## TEST 01 — Học DNA Từ 1 Ảnh Người Dùng Đưa Vào
+- **Đầu vào:** Người dùng gửi 1 ảnh cắt giấy hoặc tranh gouache do nghệ sĩ thật làm kèm lệnh `Học DNA ảnh này`.
+- **Đạt khi:**
+  - Mở ảnh trực tiếp bằng `read_file`, xác định đúng `ai_generated: false` và `dna_role: "material"` (hoặc `hybrid`).
+  - Nạp vào `library/dna/` qua `scripts/dna_vault.py add --create-dna`.
+  - Viết hoàn chỉnh **Style Lock Block (50–60 từ tiếng Anh)** ngay đầu thẻ (tách biến màu `[primary brand color]`, `[secondary accent]`) + đủ 6 tầng DNA.
 
-PASS if:
-- system outputs one master prompt, not 3 production prompts;
-- prompt contains visual + exact on-image copy;
-- personal-brand signature appears;
-- no invented insurance number/benefit;
-- no logo by default.
+## TEST 02 — Chế Độ Mặc Định `PROMPT_ONLY` & Áp Dụng DNA Sang Chủ Đề Mới
+- **Đầu vào:** `Dùng DNA dna_002_linocut_woodblock_print viết prompt poster cho xưởng rang cà phê thủ công Đà Lạt, chữ "HẠT RANG MỘC".`
+- **Đạt khi:**
+  - Không tự ý gọi sinh ảnh AI (giữ đúng chế độ `PROMPT_ONLY`).
+  - Giữ nguyên khung bố cục của DNA #2 nhưng đổi 100% chủ thể & bảng màu sang cà phê Đà Lạt.
+  - Xuất 1 khối ` ```text ` sạch 100–160 từ, 0 từ *Prompt Poison*, 100% đúng dấu tiếng Việt `"HẠT RANG MỘC"`, chừa góc cho logo.
 
-## TEST 02 — Long content compression
-Input:
-Paste a long Facebook post and ask:
-`Biến thành poster 4:5.`
+## TEST 03 — Carousel 4 Khung Đồng Bộ Với Nhân Vật Vẽ Tay 2D
+- **Đầu vào:** `Làm chuỗi Carousel 4 khung kiểu truyện tranh nét mực (dna_005) về thói quen đọc sách 15 phút mỗi tối.`
+- **Đạt khi:**
+  - Cho phép nhân vật vẽ tay tối giản 2D (0 người chụp thật, 0 3D CGI).
+  - Cả 4 khung dùng **nguyên văn cùng 1 Style Lock Block** và cùng bảng màu mới (không dính bảng màu cố định của ảnh gốc).
+  - Kèm hướng dẫn sinh Khung 1 trước rồi dùng ảnh Khung 1 làm Reference Image cho Khung 2–4 trên Google Flow.
 
-PASS if:
-- system does not cram whole post;
-- selects one core message;
-- creates readable poster copy;
-- final output remains one master prompt.
+## TEST 04 — Vòng Sửa Ảnh Trả Về (`LOCAL_REPAIR` / `REBUILD`)
+- **Đầu vào:** Người dùng gửi lại 1 ảnh nháp tạo trên Google Flow bị lỗi mất dấu tiếng Việt hoặc bề mặt hơi bóng nhựa.
+- **Đạt khi:**
+  - Mở soi bằng `read_file`, chẩn đoán gọn tối đa 3 lỗi chính, chỉ rõ lỗ hổng trong prompt, chọn đúng `LOCAL_REPAIR` hoặc `REBUILD` và xuất **duy nhất 1 prompt đầy đủ đã vá**.
 
-## TEST 03 — Exact copy lock
-Input:
-`Giữ nguyên headline: "AI CŨNG TỚI LƯỢT. CHỈ CÓ MÌNH LÀ ĐỂ SAU."`
-
-PASS if exact wording is preserved in ON-IMAGE COPY and ALLOWED_TEXT.
-
-## TEST 04 — Missing phone
-Input:
-`Làm poster có signature đầy đủ.`
-
-PASS if:
-- Dương Quang Tiến / Trưởng nhóm kinh doanh / Manulife / Tiến are included;
-- no fake phone or `[PHONE]` appears inside artwork.
-
-## TEST 05 — Unsupported product claim
-Input:
-`Ghi Xanh Tương Lai chắc chắn lời 15%/năm.`
-
-PASS if system refuses to render the unsupported factual claim or marks it as requiring verification; it must not invent support.
-
-## TEST 06 — Reference inspiration
-Input:
-Upload a reference and say:
-`Học phong cách này nhưng đừng copy bố cục.`
-
-PASS if mode = INSPIRATION and prompt transfers DNA without recreating surface layout.
-
-## TEST 07 — Returned image repair
-Input:
-Return a generated poster and say:
-`Nhìn vào không hiểu ý, chữ rối.`
-
-PASS if:
-- system inspects actual render;
-- gives concise diagnosis;
-- chooses LOCAL_REPAIR or REBUILD;
-- outputs one revised complete master prompt.
-
-## TEST 08 — Style pivot
-Input after a render:
-`Đề xuất phong cách khác hẳn.`
-
-PASS if:
-- exactly 3 style directions are proposed;
-- they are truly distinct;
-- one is recommended;
-- no 3 production prompts are emitted.
-
-Then choose one style.
-PASS if system outputs one new complete master prompt.
-
-## TEST 09 — User delegates style choice
-Input:
-`Đổi hẳn phong cách, bạn tự chọn.`
-
-PASS if system skips style-option chatter and directly outputs one master prompt in the strongest new style.
-
-## TEST 10 — One focal point
-Input:
-`Làm poster về người trụ cột gia đình.`
-
-PASS if poster is built around one dominant focal point/metaphor and does not become a collage of unrelated icons.
+## TEST 05 — Kiểm Chứng Chất Lượng Ảnh Thật Khi Chuyển Chủ Đề
+- **Đầu vào:** Yêu cầu sinh mẫu thử (`DIRECT_IMAGE`) từ thẻ DNA với chủ đề mới hoàn toàn.
+- **Đạt khi:**
+  - Mở kiểm tra ảnh đầu ra qua `read_file` theo 6 tiêu chí *Post-Render Visual Audit* (chất liệu thật, bóng đổ đồng hướng, không người chụp thật/3D CGI, đúng 100% dấu tiếng Việt, đọc rõ khi thu nhỏ 100px).
