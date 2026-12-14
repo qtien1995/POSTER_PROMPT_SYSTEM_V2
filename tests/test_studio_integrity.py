@@ -1,12 +1,12 @@
 """
-Tactile Craft & Visual DNA Studio V10.0 — Integrity & CLI Verification Suite.
+Tactile Craft & Visual DNA Studio V10.5 — Integrity & CLI Verification Suite.
 
 Focuses strictly on substantive technical checks (avoiding brittle prose assertions):
 1. Obsolete directories/scripts cleanly removed (prompts_chat, pinterest duplicate, legacy V2-V7).
 2. Unified library/dna/ vault integrity: index.json matches files on disk, valid Pillow images,
    required schema fields (ai_generated, dna_role, medium), and extractable 40-75 word Style Lock Blocks.
 3. Zero-leak audit (no personal info / old brand lock-in / deprecated tool refs) and live file:/// links.
-4. Job prompt quality audit (word count bounds, zero Prompt Poison, no long bullet lists).
+4. Job prompt quality audit (3-Mode word bounds 95-275, zero Prompt Poison, structured bullets anti-wall-of-text).
 5. scripts/dna_vault.py CLI E2E (add, list, show, fusion-args warnings + Style Lock Block, remove + cleanup).
 """
 
@@ -31,7 +31,6 @@ import dna_vault  # noqa: E402
 BANNED_LEAK_TOKENS = [
     "0935 074 268",
     "Dương Quang Tiến",
-    "Manulife",
     "Trưởng nhóm kinh doanh",
     "defaults.yaml",
     "identity.yaml",
@@ -50,6 +49,11 @@ BANNED_LEAK_TOKENS = [
     "library/craft/",
     "library/references/",
     "prompts_community.json",
+]
+
+# Brand lock-in check applies strictly to core studio files (not client projects under jobs/)
+BANNED_CORE_BRAND_TOKENS = [
+    "Manulife",
 ]
 
 PROMPT_POISON_TOKENS = [
@@ -171,6 +175,9 @@ def test_zero_leak_and_live_links():
         lower_content = content.lower()
         for token in BANNED_LEAK_TOKENS:
             assert token.lower() not in lower_content, f"Found banned legacy token '{token}' in {rel}"
+        if not rel.startswith("jobs" + os.sep):
+            for brand_token in BANNED_CORE_BRAND_TOKENS:
+                assert brand_token.lower() not in lower_content, f"Found core brand lock-in '{brand_token}' in {rel}"
 
         if rel.endswith(".md"):
             for match in file_uri_pattern.finditer(content):
@@ -203,11 +210,17 @@ def test_job_prompts_quality():
 
         for idx, block in enumerate(blocks, 1):
             wc = len(block.split())
-            assert 95 <= wc <= 180, f"Job '{name}' prompt #{idx} has {wc} words (expected 95-180)"
+            assert 95 <= wc <= 275, f"Job '{name}' prompt #{idx} has {wc} words (expected 95-275 across Modes 1-3)"
             lower_b = block.lower()
             for poison in PROMPT_POISON_TOKENS:
                 assert poison not in lower_b, f"Job '{name}' prompt #{idx} contains Prompt Poison '{poison}'"
-            assert "•" not in block, f"Job '{name}' prompt #{idx} contains bullet list"
+            # Allow structured concise bullets/checks/stars (Modes 2-3), block unstructured bullet spam or walls of text
+            marker_count = sum(block.count(m) for m in ("•", "☑", "★"))
+            assert marker_count <= 9, f"Job '{name}' prompt #{idx} has too many list markers ({marker_count} > 9)"
+            quoted_segments = re.findall(r'"([^"]+)"', block)
+            for seg in quoted_segments:
+                seg_wc = len(seg.split())
+                assert seg_wc <= 35, f"Job '{name}' prompt #{idx} has a wall-of-text quoted segment ({seg_wc} words > 35)"
             checked_prompts += 1
 
     assert checked_prompts >= 3, "Expected at least 3 verified job prompts"
@@ -298,10 +311,10 @@ def test_dna_vault_cli_e2e():
 
 
 if __name__ == "__main__":
-    print("Running Tactile Craft & Visual DNA Studio V10.0 Integrity Suite...")
+    print("Running Tactile Craft & Visual DNA Studio V10.5 Integrity Suite...")
     test_obsolete_removed()
     test_dna_vault_integrity()
     test_zero_leak_and_live_links()
     test_job_prompts_quality()
     test_dna_vault_cli_e2e()
-    print("ALL V10.0 INTEGRITY TESTS PASSED SUCCESSFULLY!")
+    print("ALL V10.5 INTEGRITY TESTS PASSED SUCCESSFULLY!")

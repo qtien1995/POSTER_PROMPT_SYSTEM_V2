@@ -1,7 +1,7 @@
-# MASTER FONT CATALOG & MULTI-GENRE TYPOGRAPHY SYSTEM (V10.0)
+# MASTER FONT CATALOG & MULTI-GENRE TYPOGRAPHY SYSTEM (V10.5)
 
-**Hệ thống phân loại & phối chữ cho Tactile Craft & Visual DNA Studio V10.0** — hỗ trợ dịch dáng chữ sang chất liệu thủ công (giấy cắt, cọ gouache, bản khắc mộc bản, mực in Riso, chỉ thêu) và chuẩn hóa chữ tiếng Việt có dấu 100%.  
-*(Lưu ý: Tối giản chữ cho Google Flow — tối đa 1 tiêu đề ngắn <10 từ + 1 dòng phụ; mọi chữ tiếng Việt phải giữ nguyên 100% chính tả và dấu thanh.)*
+**Hệ thống phân loại & phối chữ cho Tactile Craft & Visual DNA Studio V10.5** — hỗ trợ dịch dáng chữ sang chất liệu thủ công & bản vẽ thông số (giấy cắt, cọ gouache, bản khắc mộc bản, mực Riso, bản vẽ Blueprint, thẻ mô-đun) và chuẩn hóa chữ tiếng Việt có dấu 100%.  
+*(Lưu ý mật độ chữ theo 3 Mode trên Google Flow: **Mode 1 Editorial Hook** 30–55 từ VN · **Mode 2 Storytelling & Diagram** 45–85 từ VN kèm gạch ý ngắn `→` & nhãn trên vật thể · **Mode 3 Product Spec Card & Blueprint** 65–110 từ VN chia ô/đường gióng rõ ràng; mọi chữ tiếng Việt giữ nguyên 100% chính tả và dấu thanh.)*
 
 ---
 
@@ -118,7 +118,17 @@
 
 ---
 
-## 3. CHỮ TIẾNG VIỆT SỐNG BẰNG NANO BANANA 3 (`svg_layering`)
+## 3. PHỐI MÀU CHỮ 2 TẦNG & CẤU TRÚC NHÃN THÔNG SỐ (*TWO-TONE CONTRAST & CALLOUTS*)
+
+Để poster giàu thông tin vẫn thoáng mắt và nổi bật ngay trên màn hình điện thoại:
+- **Tiêu đề 2 màu tương phản:** Dòng dẫn bối cảnh dùng sắc đậm nền nã (hoặc chữ viền rỗng trên nền tối), dòng con số/quyền lợi đắt giá dùng sắc nhấn thương hiệu hoặc vàng đồng nổi bật.
+- **Thanh highlight nền đặc (*Accent Ribbon Bar*):** Đặt dòng ngoại lệ/ưu điểm gây bất ngờ lên một dải màu đậm tương phản cao ngay dưới tiêu đề chính.
+- **Hệ thống gạch ý & mũi tên chốt (`•` / `☑` / `★` / `→`):** Giới hạn tối đa 2–3 ý ngắn rõ con số mỗi khối, in đậm cụm từ khóa cốt lõi và kết bằng mũi tên `→` dẫn tới hệ quả/lợi ích.
+- **Con dấu số liệu (*Metric Seal*):** Tách con số đắt giá nhất (`200 TRIỆU`, `150%`, `18 GIỜ`, `10% / NĂM`) vào một huy chương giấy cắt hoặc tem kim loại nổi cạnh chủ thể chính.
+
+---
+
+## 4. CHỮ TIẾNG VIỆT SỐNG BẰNG NANO BANANA 3 (`svg_layering`)
 
 Khi thiết kế poster hoặc đồ họa có nhiều chữ tiếng Việt cần độ chính xác tuyệt đối và khả năng chỉnh sửa từng câu sau khi tạo:
 - Dùng chế độ **`svg_layering`** của **Nano Banana 3 (`gemini-nano-banana-3`)** trên `v1beta` (`thinking_level` `"medium"` hoặc `"high"`):

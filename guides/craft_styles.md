@@ -1,6 +1,6 @@
-# Craft Styles Playbook — 12 Công Thức Chất Liệu Thủ Công Chuẩn Mực (V10.0)
+# Craft Styles Playbook — 14 Công Thức Chất Liệu Thủ Công & Đồ Họa Thông Số (V10.5)
 
-Thư viện chất liệu mặc định của **Tactile Craft & Visual DNA Studio V10.0**, tối ưu cho **Google Flow (Nano Banana 3)** nhằm tạo bề mặt giấy, mực, cọ, sợi vải có xúc giác thật và khuyết điểm thủ công hữu cơ — hoàn toàn thoát khỏi bề mặt nhựa CGI.
+Thư viện chất liệu & hệ ngôn ngữ đồ họa chuẩn mực của **Tactile Craft & Visual DNA Studio V10.5**, tối ưu cho **Google Flow (Nano Banana 3)** — kết hợp xúc giác giấy, mực, cọ, sợi vải thật với **2 hệ đồ họa truyền tải thông số chuyên sâu (#13, #14)** và kỹ thuật gắn nhãn trực tiếp vào vật thể (*Diegetic Labeling*), hoàn toàn thoát khỏi bề mặt nhựa CGI.
 
 > **Nguyên tắc vàng:** Mỗi prompt chỉ chọn **1 chất liệu chủ đạo** (tối đa phối nhẹ 1 chất liệu bổ trợ ăn khớp tự nhiên như *cut paper + risograph ink* hoặc *watercolor + dip-pen ink*). Không dùng đất sét 3D bóng nhựa (*claymation*) vì dễ trượt về cảm giác 3D CGI.
 
@@ -92,13 +92,41 @@ Thư viện chất liệu mặc định của **Tactile Craft & Visual DNA Studi
 
 ---
 
+## TRỤC D — ĐỒ HỌA THÔNG SỐ & KIẾN TRÚC BẢN VẼ (*Information-Rich Spec & Blueprint Systems*)
+
+> Chuyên trị **Mode 3 (Product Spec Card & Technical Blueprint)** và **Carousel Kịch Bản B** khi cần truyền tải nhiều con số, cấu tạo sản phẩm, danh mục quyền lợi hoặc bảng so sánh vượt trội mà vẫn cuốn mắt và sang trọng.
+
+### 13. Technical Blueprint & Architectural Schematic *(Bản vẽ kỹ thuật CAD & Sơ đồ đường gióng)*
+- **Từ khóa vật lý cho Flow:** `precision architectural technical blueprint schematic poster on deep matte drafting paper`, `fine millimeter coordinate grid and calibrated rulers along all four borders`, `crisp hairline technical-pen cutaway or wireframe diagram`, `soft selective accent glow marking key focal zones`, `orthogonal dashed leader lines connecting structured checkbox callout frames`, `even flat drafting illumination`, `zero photorealistic humans and zero 3D plastic CGI`.
+- **Chi tiết kỹ thuật bắt buộc (phá cảm giác đồ họa phẳng vô hồn):** `subtle matte blueprint paper tooth`, `calibrated numeric scale ticks and corner crop marks`, `authentic architectural title-block strip anchoring the bottom margin`.
+- **Hòa chữ tiếng Việt:** `high-contrast two-tone bold geometric sans headline (crisp white paired with warm gold or brand-accent numerals)` + `solid accent highlight banner strip` + `clean checkbox callout boxes (☑) and one embossed metallic metric seal`.
+- **Bảng màu kỷ luật (3–4 sắc):** Nền bản vẽ tối lì (xanh rêu bản vẽ / xanh chàm đậm / than chì kiến trúc) + đường nét trắng ngà + 1 màu nhận diện thương hiệu + 1 sắc vàng kim/đồng cho con số đắt giá. *(Cực mạnh cho: bảo hiểm, thiết bị công nghệ, cấu tạo đồ uống/cà phê nhiều tầng, đồng hồ, xe cộ, kiến trúc, y tế.)*
+
+### 14. Modular Paper-Cut Spec Card & Feature Stack *(Thẻ thông số cắt giấy mô-đun & Diorama khung bo góc)*
+- **Từ khóa vật lý cho Flow:** `editorial modular product spec card crafted in thick 300gsm matte cotton cardstock`, `stepped rounded-corner layered paper-cut shadow-box diorama occupying the center`, `three balanced raised rounded-corner cream cardstock info cards arranged below (or three stacked isometric paper feature tiers with matching tactile icons)`, `soft upper-left raking studio light casting crisp 2mm tiered drop shadows`, `strictly flat 2D layered cut-paper motifs inside the diorama, zero 3D clay dolls and zero photorealistic hands`.
+- **Khuyết điểm thủ công bắt buộc:** `visible matte cotton cardstock fibers and subtle paper flecks`, `slight hand-trimmed craft-knife edge variations`, `gentle natural curl on layered foliage or ribbon tips`.
+- **Hòa chữ tiếng Việt:** `top cut-paper pill category tag` + `two-tone condensed bold serif or sans title embedding key product numbers` + `crisp dark-ink micro-hierarchy (title + 2–3 concise bullets • or stars ★) printed cleanly onto raised cardstock info boxes`.
+- **Bảng màu kỷ luật (4–5 sắc giấy):** Khung nền màu thương hiệu đậm + bảng nội dung kem ấm (`warm oatmeal cream`) + 1–2 sắc thương hiệu trung gian + 1 sắc vàng đồng lì nhấn số liệu. *(Lý tưởng cho tờ thông số sản phẩm lưu về xem lại và chốt đơn trực tiếp.)*
+
+---
+
+## KỸ THUẬT "ĐỌC HÌNH" — NHÃN GẮN VẬT THỂ (*DIEGETIC LABELING*) & PHỐI CHỮ 2 TẦNG
+
+Để hình minh họa **trực tiếp giải thích thông tin** thay vì đứng riêng như tranh trang trí (áp dụng cho Mode 2 & Mode 3):
+- **In/Viết trực tiếp lên vật thể đời thực:** Giá cả/so sánh viết ngay trên thành bát, thân ly, nhãn chai, trang sổ tay hoặc màn hình đồng hồ.
+- **Biến vật thể thành sơ đồ & đối chứng:** Cán cân hai đĩa mang tỷ lệ `%` hoặc hóa đơn đóng dấu đỏ; mặt cắt ngôi nhà/ly cà phê/quy trình chia rõ từng tầng có nhãn tên; dải ruy-băng cắt giấy uốn quanh chủ thể mang mốc thời gian; chân vật thể hoặc luồng chảy hóa thành chuỗi thẻ/hóa đơn đánh nhãn từng bước.
+- **Đường gióng & Con dấu số liệu:** Đường đứt nét chỉ thẳng từ khung checklist `☑` vào đúng chi tiết sản phẩm + 1 huy chương/con dấu tròn hoặc tem nổi giữ con số giá trị lớn nhất (`200 TRIỆU / LẦN`, `150%`, `18 GIỜ Ủ LẠNH`).
+- **Phối 2 màu tương phản cho Tiêu đề:** Tách rõ dòng dẫn nhập và dòng con số/quyền lợi chính bằng 2 sắc độ tương phản cao hoặc đặt dòng nhấn mạnh trên 1 dải băng nền đặc.
+
+---
+
 ## BẢNG CHỌN NHANH CHẤT LIỆU THEO NHU CẦU
 
-| Nhu cầu / Chủ đề | Chất liệu ưu tiên #1 | Chất liệu ưu tiên #2 |
+| Nhu cầu / Chủ đề | Chất liệu ưu tiên #1 (Giàu thông tin) | Chất liệu ưu tiên #2 (Cảm xúc / Tác động) |
 | :--- | :--- | :--- |
-| **Bảo hiểm, Tài chính, Y tế, Gia đình** | 01. Layered Paper-Cut Relief | 04. Matte Gouache / 06. Editorial Comic |
-| **F&B, Cà phê, Tiệm bánh, Nông sản** | 04. Matte Editorial Gouache | 05. Colored Pencil & Ink / 08. Linocut |
-| **Sự kiện, Workshop, Tech, Carousel Social** | 06. Editorial Ink Comic | 07. 2–3 Color Risograph / 02. Torn Collage |
-| **Văn hóa, Di sản, Trà đạo, Bao bì thủ công** | 08. Linocut & Woodblock | 11. Sumi-e Ink Wash / 12. Hand Embroidery |
-| **Sách, Học thuật, Triết lý, Rượu/Trà cổ điển** | 10. Copperplate Etching | 09. Watercolor & Ink / 01. Paper-Cut |
-| **Thời trang, Nghệ thuật, Âm nhạc, Tối giản** | 03. Painted-Paper Cut-Outs | 07. Risograph / 12. Hand Embroidery |
+| **Bảo hiểm, Tài chính, Y tế, Giáo dục khách hàng** | 06. Editorial Ink Comic (Mode 2) / 14. Modular Spec Card (Mode 3) | 13. Technical Blueprint (Mode 3) / 01. Paper-Cut (Mode 1) |
+| **Công nghệ, Thiết bị, Cơ khí, Kiến trúc, Thông số** | 13. Technical Blueprint & Schematic (Mode 3) | 07. 2–3 Color Risograph / 14. Modular Spec Card |
+| **F&B, Cà phê, Tiệm bánh, Nông sản, Bao bì** | 04. Matte Editorial Gouache / 13. Blueprint mặt cắt tầng vị | 05. Colored Pencil & Ink / 08. Linocut |
+| **Carousel Social, Workshop, Phá định kiến** | 06. Editorial Ink Comic (Mode 2) / 10. Copperplate Diagram | 07. Risograph / 02. Torn Collage |
+| **Văn hóa, Di sản, Trà đạo, Nghệ thuật thủ công** | 08. Linocut & Woodblock / 12. Hand Embroidery | 11. Sumi-e Ink Wash / 09. Watercolor & Ink |
+| **Thời trang, Âm nhạc, Tuyên ngôn thương hiệu** | 03. Painted-Paper Cut-Outs / 07. Risograph | 10. Copperplate Etching / 01. Paper-Cut |

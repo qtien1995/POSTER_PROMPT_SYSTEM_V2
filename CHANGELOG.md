@@ -1,5 +1,19 @@
 # Changelog
 
+## V10.5 (Information-Rich Visual Storytelling & Multi-Mode Spec Architecture)
+- **Quy Trình Giao Tiếp Chuẩn (3 Bước · 2 Nhịp Chốt) & 2 Preset Facebook:**
+  - Khóa quy trình tương tác 2 nhịp chốt vào [`AGENTS.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/AGENTS.md), [`guides/studio_workflow.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/guides/studio_workflow.md) và [`tests/SMOKE_TESTS.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/tests/SMOKE_TESTS.md) (TEST 08): **Nhịp chốt 1** khai thác từ ý tưởng/vật liệu sẵn có/link web để chốt nội dung trước → **Nhịp chốt 2** đề xuất 3 phong cách (chọn 1 hoặc xuất mỗi phong cách 1 cái) kèm chọn định dạng chuẩn Facebook (**Preset FB-1: Bộ 4 ảnh `1:1` lưới 2×2 ô vuông không crop** & **Preset FB-2: Ảnh đơn/Carousel `4:5`**).
+  - Chuẩn hóa ma trận xuất khi chọn *"mỗi phong cách 1 cái"* + Bộ 4 ảnh: xuất trước **3 prompt Khung 1 (`01/04`)** để test trên Google Flow, chốt phong cách ưng ý rồi mới triển khai Khung 2–4 đồng bộ (cùng ngoại lệ *Fast-Track* khi người dùng đã chốt đủ 3 yếu tố từ đầu).
+- **Kiến Trúc 3 Chế Độ Mật Độ Thông Tin (Chấm dứt lỗi "tiết kiệm chữ vô hồn"):**
+  - Nâng cấp [`AGENTS.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/AGENTS.md), [`guides/studio_workflow.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/guides/studio_workflow.md) và [`guides/dna_engine.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/guides/dna_engine.md) với **3 Information Density Modes**: **Mode 1 (*Editorial Hook*, 30–55 từ VN · 130–185 từ prompt)**, **Mode 2 (*Storytelling & Annotated Diagram*, 45–85 từ VN · 160–225 từ prompt)** và **Mode 3 (*Product Spec Card & Technical Blueprint*, 65–110 từ VN · 190–265 từ prompt)**.
+  - Bổ sung **2 kịch bản Carousel 4 khung giàu thông tin** (Kịch bản A: Phá định kiến & Bài toán thực tế; Kịch bản B: Trình diễn sản phẩm chuyên sâu + 3 tầng đặc quyền vượt trội).
+- **Mở Rộng 12 → 14 Công Thức Đồ Họa & Kỹ Thuật "Đọc Hình" (*Diegetic Labeling*):**
+  - Thêm **#13 Technical Blueprint & Architectural Schematic** (lưới tọa độ, đường gióng `☑`, con dấu số liệu) và **#14 Modular Paper-Cut Spec Card & Feature Stack** (diorama cắt giấy 2D + 3 hộp thông số hoặc 3 tầng thẻ ngang) vào [`guides/craft_styles.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/guides/craft_styles.md).
+  - Chuẩn hóa kỹ thuật **Diegetic Labeling** (chữ/số gắn trực tiếp vào vật thể minh họa) và **phối màu chữ 2 tầng tương phản / thanh highlight nền đặc / con dấu số liệu** tại [`library/typography/MASTER_FONT_CATALOG.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/library/typography/MASTER_FONT_CATALOG.md).
+- **15 Công Thức Tiêu Đề Kéo Mắt & Bộ Kiểm Định Thực Chất:**
+  - Bổ sung 5 công thức tiêu đề 2 tầng giàu sức hút (gắn con số định vị, đối nghịch thị trường, thừa nhận ngược, điểm mù/bài toán thực tế, tuyên ngôn đảo chiều) và cho phép bullet ngắn có mũi tên chốt `→` trong [`guides/anti_slop.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/guides/anti_slop.md).
+  - Cập nhật [`tests/test_studio_integrity.py`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/tests/test_studio_integrity.py) (khung 95–275 từ theo 3 Mode, kiểm soát chống tường chữ thay vì cấm cứng `•`, giữ nghiêm 100% Zero-Leak) và nâng cấp bộ đối chứng Carousel 4 khung trong `jobs/`.
+
 ## V10.0 Final (Tactile Craft & Visual DNA Studio — Unified DNA Vault, Style Lock Block & Anti-AI Verification)
 - **Hợp Nhất Một Kho Visual DNA Duy Nhất & Chặn Vòng Lặp "AI Học AI":**
   - Thay thế `library/pinterest/` + `scripts/pinterest_ref.py` bằng kho tập trung [`library/dna/`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/library/dna/README.md) và CLI tinh gọn 5 lệnh [`scripts/dna_vault.py`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/scripts/dna_vault.py) (`add`, `list`, `show`, `fusion-args`, `remove`).

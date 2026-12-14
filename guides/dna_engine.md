@@ -59,11 +59,11 @@ Mở thẻ mới tạo tại `library/dna/cards/<slug>.md` và điền đầy đ
 
 ---
 
-## 3. Cầu Nối DNA → Prompt Google Flow (Công Thức 50/50)
+## 3. Cầu Nối DNA → Prompt Google Flow (Công Thức 2 Mảnh Theo 3 Chế Độ Thông Tin)
 
-Mỗi prompt hoàn chỉnh dài **100–160 từ** được ráp gọn từ đúng 2 mảnh:
-1. **Mảnh 1 — `Style Lock Block` (50–60 từ):** Copy nguyên văn từ thẻ DNA trong `library/dna/cards/<slug>.md` (chạy nhanh `python scripts/dna_vault.py show <slug>`), chỉ thay `[primary brand color]` và `[secondary accent]` bằng 2 màu của dự án hiện tại.
-2. **Mảnh 2 — `Subject & Vietnamese Copy` (50–100 từ):** Mô tả 1–3 vật thể/khung cảnh hoàn toàn mới của đề bài + tối đa 1 Headline (<10 từ) & 1 dòng phụ trong ngoặc kép `""` + câu chừa góc sạch cho logo chính thức.
+Mỗi prompt hoàn chỉnh dài **130–265 từ** (Mode 1: `130–185`, Mode 2: `160–225`, Mode 3: `190–265`) được ráp gọn từ đúng 2 mảnh:
+1. **Mảnh 1 — `Style Lock Block` (50–60 từ):** Copy nguyên văn từ thẻ DNA trong `library/dna/cards/<slug>.md` (chạy nhanh `python scripts/dna_vault.py show <slug>`), chỉ thay `[primary brand color]` và `[secondary accent]` bằng 2 màu nhận diện thật của thương hiệu đề bài.
+2. **Mảnh 2 — `Subject, Official Logo & Hierarchical Copy` (80–205 từ):** Gọi đích danh **Logo chính thức của đúng thương hiệu đề bài** (đính kèm file logo gốc trong `assets/`) + mô tả 1–3 vật thể/sơ đồ đã nghiên cứu sâu + **hệ thống thông tin phân cấp theo Mode 1/2/3** trong ngoặc kép `""` (Tiêu đề 2 tầng phối 2 màu, gạch ý ngắn chốt mũi tên `→`, nhãn gắn trực tiếp lên vật thể *Diegetic Labels* hoặc hộp thông số/đường gióng và dải chân trang).
 
 ---
 
