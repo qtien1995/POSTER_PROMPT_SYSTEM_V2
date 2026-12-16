@@ -1,13 +1,13 @@
 # TACTILE CRAFT & VISUAL DNA STUDIO V10.5
 
-Hệ thống **tự nghiên cứu sản phẩm sâu, thiết kế kiến trúc thông tin 3 chế độ (130–265 từ), học Visual DNA từ ảnh mẫu & định hình 14 phong cách thủ công / đồ họa thông số** tối ưu trực tiếp cho **Google Flow (Nano Banana 3)** và **Antigravity (`image-generator` / `gemini-nano-banana-3`)**, áp dụng linh hoạt cho mọi thương hiệu và ngành nghề.
+Hệ thống **tự nghiên cứu sản phẩm sâu, thiết kế kiến trúc thông tin 3 chế độ (130–265 từ), học Visual DNA từ ảnh mẫu & định hình 32 phong cách thủ công / đồ họa thông số (14 lõi + 18 mở rộng)** tối ưu trực tiếp cho **Google Flow (Nano Banana 3)** và **Antigravity (`image-generator` / `gemini-nano-banana-3`)**, áp dụng linh hoạt cho mọi thương hiệu và ngành nghề.
 
 ---
 
 ## Triết Lý V10.5 (Information-Rich Visual Storytelling & Tactile Craft)
 - **Không Người Chụp Thật & Không 3D CGI Nhân Vật:** Cấm tuyệt đối chân dung/bàn tay tả thực và nhân vật 3D nhựa bóng; **cho phép nhân vật vẽ tay / cắt giấy phẳng 2D** hoặc tuyến nét giải phẫu bản vẽ kỹ thuật khi hợp đề bài.
 - **3 Chế Độ Mật Độ Thông Tin (*Chấm dứt bệnh "tiết kiệm chữ vô hồn"*):** Chọn linh hoạt theo mục tiêu bài đăng — **Mode 1 (*Editorial Hook*, 30–55 từ VN · 130–185 từ prompt)**, **Mode 2 (*Storytelling & Annotated Diagram*, 45–85 từ VN · 160–225 từ prompt)** với gạch ý chốt `→` & nhãn gắn trực tiếp vào vật thể (*Diegetic Labels*), và **Mode 3 (*Product Spec Card & Technical Blueprint*, 65–110 từ VN · 190–265 từ prompt)** với 3 hộp thông số, 3 tầng thẻ ngang hoặc đường gióng `☑` + con dấu số liệu.
-- **14 Công Thức Chất Liệu & Đồ Họa Thông Số:** Mở rộng từ 12 chất liệu thủ công thật thêm **#13 Technical Blueprint & Schematic** và **#14 Modular Paper-Cut Spec Card**, kết hợp **15 công thức tiêu đề giàu sức hút** và phối màu chữ 2 tầng tương phản.
+- **32 Công Thức Chất Liệu & Đồ Họa (14 Lõi + 18 Mở Rộng):** Gồm 14 công thức lõi (12 thủ công + #13 Technical Blueprint + #14 Modular Paper-Cut Spec Card) và 18 phong cách mở rộng (In ấn cổ điển, Trường phái Poster kinh điển, Di sản Á–Âu và Isotype / Exploded Patent / Archival Bento Ledger), kết hợp **15 công thức tiêu đề giàu sức hút** và phối màu chữ 2 tầng tương phản.
 - **Một Kho Visual DNA Duy Nhất (`library/dna/`) + Chặn "AI Học AI":** Phân tách rõ **Ảnh tác phẩm người thật làm (`ai_generated: false`, `dna_role: "material"`)** và **Ảnh nguồn AI (`ai_generated: true`, `dna_role: "layout"`)** kèm **Style Lock Block (50–60 từ)** ở đầu mỗi thẻ.
 - **Tự Nghiên Cứu Sản Phẩm Sâu, Quy Trình Giao Tiếp 2 Nhịp Chốt & Mặc Định `PROMPT_ONLY`:** Không cố định thương hiệu cũ; nhận đầu vào từ ý tưởng, vật liệu sẵn có hoặc link web → **Nhịp chốt 1 (chốt nội dung)** → **Nhịp chốt 2 (chọn 1 hoặc cả 3 phong cách + chốt định dạng chuẩn Facebook: Bộ 4 ảnh `1:1` lưới 2×2 ô vuông hoặc Ảnh đơn/Carousel `4:5`)** → xuất `MASTER_PROMPTS.md` kèm file Logo chính thức.
 
@@ -21,7 +21,7 @@ POSTER_PROMPT_SYSTEM_V2/
 ├── README.md                           # Tổng quan & hướng dẫn lệnh nhanh
 ├── CHANGELOG.md                        # Lịch sử nâng cấp V8 -> V9 -> V10.0 -> V10.5
 ├── guides/
-│   ├── craft_styles.md                 # 14 công thức (12 thủ công + #13 Blueprint + #14 Spec Card) & Diegetic Labeling
+│   ├── craft_styles.md                 # 32 công thức (14 lõi Trục A–D + 18 mở rộng Trục E–H) & Diegetic Labeling
 │   ├── dna_engine.md                   # Quy trình Học DNA từ 1 ảnh, Style Lock Block & săn tác phẩm thật
 │   ├── anti_slop.md                    # Lọc AI-Slop, 15 công thức tiêu đề, 3 Mode mật độ chữ & LOCAL_REPAIR
 │   └── studio_workflow.md              # Quy trình giao tiếp 2 nhịp chốt, 5 bước thực thi, bộ 4 ảnh & Nano Banana 3

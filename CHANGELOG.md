@@ -1,5 +1,14 @@
 # Changelog
 
+## V10.6 (Extended Style Library — 14 Core + 18 Deep-Researched Styles)
+- **Mở Rộng Kho Phong Cách Từ 14 → 32 Công Thức (Phương án 2 Tầng: 14 Lõi + 18 Mở Rộng):**
+  - Giữ nguyên **14 công thức lõi (Trục A–D)** tại [`guides/craft_styles.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/guides/craft_styles.md) và bổ sung **18 phong cách mới (`#15 → #32`)** qua 4 trục mở rộng từ Deep Research (toàn bộ tuân thủ 0 người chụp thật, 0 nhân vật 3D CGI nhựa):
+    - **Trục E (In ấn & khắc ngược):** `#15 Letterpress Wood-Type`, `#16 Cyanotype Sun-Print`, `#17 Pochoir Stencil Gouache`, `#18 Scratchboard Engraving`.
+    - **Trục F (Trường phái poster & minh họa kinh điển):** `#19 Ligne Claire`, `#20 Swiss International Typographic Grid`, `#21 Mid-Century Geometric / WPA`, `#22 Polish School of Posters`.
+    - **Trục G (Di sản thủ công Á–Âu & vật liệu đặc thù):** `#23 Ukiyo-e / Shin-hanga Bokashi`, `#24 Đông Hồ Giấy Điệp`, `#25 Sơn Mài Khảm Vỏ Trứng`, `#26 Azulejo Ceramic Tile`, `#27 Suminagashi Marbling`, `#28 Indigo Sashiko & Batik`, `#29 Flat 2D Stained Glass & Cloisonné`.
+    - **Trục H (Đồ họa thông số, biểu tượng & chứng từ lưu trữ cho Mode 2–3):** `#30 Isotype Pictogram System`, `#31 USPTO Exploded Patent & Botanical Plate`, `#32 Archival Bento Ledger & Receipt Ephemera`.
+  - Đồng bộ Bảng chọn nhanh theo nhu cầu và cập nhật tài liệu tham chiếu tại [`AGENTS.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/AGENTS.md), [`README.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/README.md), [`guides/anti_slop.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/guides/anti_slop.md) và [`guides/studio_workflow.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/guides/studio_workflow.md) (mặc định phối **2 lõi + 1 mở rộng** khi gợi ý 3 lựa chọn để tránh loãng).
+
 ## V10.5 (Information-Rich Visual Storytelling & Multi-Mode Spec Architecture)
 - **Quy Trình Giao Tiếp Chuẩn (3 Bước · 2 Nhịp Chốt) & 2 Preset Facebook:**
   - Khóa quy trình tương tác 2 nhịp chốt vào [`AGENTS.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/AGENTS.md), [`guides/studio_workflow.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/guides/studio_workflow.md) và [`tests/SMOKE_TESTS.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/tests/SMOKE_TESTS.md) (TEST 08): **Nhịp chốt 1** khai thác từ ý tưởng/vật liệu sẵn có/link web để chốt nội dung trước → **Nhịp chốt 2** đề xuất 3 phong cách (chọn 1 hoặc xuất mỗi phong cách 1 cái) kèm chọn định dạng chuẩn Facebook (**Preset FB-1: Bộ 4 ảnh `1:1` lưới 2×2 ô vuông không crop** & **Preset FB-2: Ảnh đơn/Carousel `4:5`**).

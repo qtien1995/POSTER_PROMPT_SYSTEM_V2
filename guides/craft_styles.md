@@ -1,6 +1,6 @@
-# Craft Styles Playbook — 14 Công Thức Chất Liệu Thủ Công & Đồ Họa Thông Số (V10.5)
+# Craft Styles Playbook — 32 Công Thức Chất Liệu & Đồ Họa (14 Core + 18 Extended · V10.6)
 
-Thư viện chất liệu & hệ ngôn ngữ đồ họa chuẩn mực của **Tactile Craft & Visual DNA Studio V10.5**, tối ưu cho **Google Flow (Nano Banana 3)** — kết hợp xúc giác giấy, mực, cọ, sợi vải thật với **2 hệ đồ họa truyền tải thông số chuyên sâu (#13, #14)** và kỹ thuật gắn nhãn trực tiếp vào vật thể (*Diegetic Labeling*), hoàn toàn thoát khỏi bề mặt nhựa CGI.
+Thư viện chất liệu & hệ ngôn ngữ đồ họa chuẩn mực của **Tactile Craft & Visual DNA Studio**: gồm **14 công thức lõi (Trục A–D)** ưu tiên mặc định và **18 công thức mở rộng (Trục E–H)** thu thập qua Deep Research, tối ưu cho **Google Flow (Nano Banana 3)** — hoàn toàn thoát khỏi bề mặt nhựa CGI.
 
 > **Nguyên tắc vàng:** Mỗi prompt chỉ chọn **1 chất liệu chủ đạo** (tối đa phối nhẹ 1 chất liệu bổ trợ ăn khớp tự nhiên như *cut paper + risograph ink* hoặc *watercolor + dip-pen ink*). Không dùng đất sét 3D bóng nhựa (*claymation*) vì dễ trượt về cảm giác 3D CGI.
 
@@ -120,13 +120,143 @@ Thư viện chất liệu & hệ ngôn ngữ đồ họa chuẩn mực của **T
 
 ---
 
-## BẢNG CHỌN NHANH CHẤT LIỆU THEO NHU CẦU
+## PHẦN II — 18 PHONG CÁCH MỞ RỘNG (*EXTENDED STYLES: TRỤC E–H · #15 → #32*)
 
-| Nhu cầu / Chủ đề | Chất liệu ưu tiên #1 (Giàu thông tin) | Chất liệu ưu tiên #2 (Cảm xúc / Tác động) |
+> Dùng khi cần mở rộng bản sắc theo ngành hàng đặc thù, chiều sâu văn hóa Á–Âu, kỹ thuật in ấn cổ điển hoặc trình diễn dữ liệu chuyên biệt. Vẫn giữ nguyên nguyên tắc **1 chất liệu chủ đạo/prompt**, **0 người chụp thật** và **0 nhân vật 3D CGI nhựa**.
+
+---
+
+## TRỤC E — IN ẤN & KHẮC NGƯỢC THỦ CÔNG MỞ RỘNG (*Extended Printmaking & Subtractive Craft*)
+
+### 15. Letterpress Wood-Type Broadside *(In chữ gỗ ép lún Letterpress)*
+- **Từ khóa vật lý cho Flow:** `authentic wood-type letterpress broadside poster on heavy 400gsm cotton rag paper`, `deep physical debossed impression`, `crisp modular wood-block typographic lockup`, `flat overhead studio scan with subtle upper-left raking light revealing paper embossing`.
+- **Khuyết điểm thủ công bắt buộc:** `visible natural maple wood-grain striations inside solid ink letters`, `microscopic ink-squeeze halo around letter edges`, `subtle roller streaks and uneven vintage type-block wear`.
+- **Hòa chữ tiếng Việt:** `bold condensed or slab wood-type capitals pressed deeply into thick cotton paper alongside sturdy horizontal brass rules`.
+- **Bảng màu kỷ luật (2–3 màu mực):** Giấy kem cotton + mực dầu đen than + 1–2 màu trầm (đỏ son / xanh cổ vịt).
+
+### 16. Cyanotype Sun-Print & Herbarium *(In lam Phổ Cyanotype & Tiêu bản thực vật)*
+- **Từ khóa vật lý cho Flow:** `handmade Prussian-blue cyanotype sun-print poster on heavy cold-press watercolor rag paper`, `crisp botanical and symbolic object photogram silhouettes in stark paper white`, `soft chemical wash gradients`, `flat archival herbarium sheet presentation`.
+- **Khuyết điểm thủ công bắt buộc:** `hand-brushed ferric solution borders extending unevenly past the frame`, `subtle water-rinse pigment pooling and mottled blue tonal shifts`, `raw deckled cotton paper fibers`.
+- **Hòa chữ tiếng Việt:** `refined editorial serif or clean typewriter monospace lettering printed on pasted ivory specimen tags or framed in deep Prussian-blue negative space`.
+- **Bảng màu kỷ luật (2–3 sắc):** Xanh Prussian blue + trắng giấy kem + tối đa 1 dấu sáp đỏ trầm hoặc nhãn giấy ngà.
+
+### 17. Pochoir Art Deco Stencil Gouache *(In khuôn tô cọ Pochoir)*
+- **Từ khóa vật lý cho Flow:** `vintage French pochoir stencil-colored gouache poster on matte cream laid paper`, `crisp hand-cut stencil silhouettes filled with stippled matte gouache pigment`, `elegant Art Deco geometric rhythm`, `flat straight-on archival print presentation`.
+- **Khuyết điểm thủ công bắt buộc:** `subtle dry-brush stipple texture inside flat color shapes`, `tiny hand-cut stencil bridge gaps and slight pigment bleed under stencil edges`, `visible fine laid-paper lines`.
+- **Hòa chữ tiếng Việt:** `streamlined inline Art Deco display capitals or elegant high-contrast serif lettering painted in matching matte stencil gouache`.
+- **Bảng màu kỷ luật (3–4 màu):** Giấy kem laid + 2–3 sắc sang trọng (vàng nghệ, xanh ngọc, đỏ rượu, đen mực).
+
+### 18. Scratchboard / Scraperboard Engraving *(Khắc cạo bảng đất sét đen)*
+- **Từ khóa vật lý cho Flow:** `hand-carved clayboard scratchboard engraving illustration`, `velvety matte black India ink surface incised with crisp fine white kaolin-clay lines`, `intricate cross-hatching and directional flick-strokes emerging from pure dark negative space`, `optional selective transparent watercolor tint over carved highlights`.
+- **Khuyết điểm thủ công bắt buộc:** `microscopic tapered knife-scrape strokes and stippled needle marks`, `raw chalky matte clay sheen inside carved lines`, `slight hand-engraved line spacing irregularities`.
+- **Hòa chữ tiếng Việt:** `crisp ivory serif or condensed grotesque capitals carved sharply out of the solid matte black surface with one muted amber or brick accent`.
+- **Bảng màu kỷ luật (2–3 màu):** Nền mực đen Ấn Độ lì + nét trắng đất sét cao lanh + tối đa 1 sắc màu nước trong mờ nhấn trọng tâm.
+
+---
+
+## TRỤC F — TRƯỜNG PHÁI POSTER & MINH HỌA KINH ĐIỂN (*Historic Poster Movements & Ligne Claire*)
+
+### 19. Ligne Claire Architectural Comic *(Nét mực đều Ligne Claire kiểu Hergé / Moebius)*
+- **Từ khóa vật lý cho Flow:** `classic Franco-Belgian Ligne Claire 2D comic illustration on smooth uncoated cream bristol paper`, `crisp uniform-weight black ink contours`, `zero cross-hatching and zero gradient shading`, `flat solid matte color fills with simplified geometric cast shadows`, `meticulous architectural cutaway backdrop with minimal 2D stylized characters`.
+- **Khuyết điểm thủ công bắt buộc:** `authentic fountain-pen ink flow slight corner rounding`, `subtle uncoated paper ink absorption`, `flat offset-print matte color separation`.
+- **Hòa chữ tiếng Việt:** `bold condensed display title anchored on a solid flat color strip paired with neat black-bordered callout pills and diegetic object labels`.
+- **Bảng màu kỷ luật (4–5 màu):** Nền giấy kem mịn + mực đen đều nét + 3–4 mảng màu phẳng sạch kiểu tạp chí châu Âu.
+
+### 20. Swiss International Typographic Grid *(Lưới Toán Học Thụy Sĩ — Müller-Brockmann)*
+- **Từ khóa vật lý cho Flow:** `mid-century Swiss International Typographic Style poster printed on uncoated matte archival paper`, `strict mathematical asymmetrical grid layout`, `bold geometric color-field arcs and circles symbolizing rhythm`, `clean left-aligned grotesque sans-serif hierarchy with active structural white space`, `zero decorative borders or 3D effects`.
+- **Khuyết điểm thủ công bắt buộc:** `subtle matte offset lithography ink grain`, `crisp uncoated archival paper tooth across large white space`, `microscopic solid-ink edge softness`.
+- **Hòa chữ tiếng Việt:** `oversized left-aligned grotesque sans-serif headline locked to mathematical columns paired with crisp technical monospace sub-data`.
+- **Bảng màu kỷ luật (2–3 màu):** Nền trắng ngà/xám lạnh + đen mực + 1 màu nhận diện rực sắc nét.
+
+### 21. Mid-Century Geometric Minimalism & WPA Screenprint *(Tối giản hình học Charley Harper / WPA)*
+- **Từ khóa vật lý cho Flow:** `mid-century modern geometric minimalism poster in crisp flat silkscreen print aesthetic on heavy matte poster board`, `cleverly reduced geometric shapes forming flora, objects, and landscapes`, `bold rhythmic repetition and clean edge-to-edge color blocking`, `flat 2D orthographic composition`.
+- **Khuyết điểm thủ công bắt buộc:** `authentic flat silkscreen ink opacity with subtle 0.5mm screen registration shifts`, `fine matte cotton paper tooth peeking at sharp corners`, `slight dry-edge ink texture`.
+- **Hòa chữ tiếng Việt:** `bold geometric sans or condensed block capitals integrated directly into top or bottom solid color bands`.
+- **Bảng màu kỷ luật (4–5 màu):** Bảng màu thiên nhiên hiện đại (xanh thông, đất nung, vàng mù tạt, kem ấm, xanh chàm).
+
+### 22. Polish School of Posters Metaphor *(Ẩn dụ Siêu Thực Trường Phái Poster Ba Lan)*
+- **Từ khóa vật lý cho Flow:** `classic Polish School of Posters conceptual editorial illustration on matte off-white poster stock`, `single arresting surreal visual metaphor with bold economy of form`, `expressive dry-brush gouache strokes, ink splatters, and raw paper collage elements`, `integrated hand-painted display lettering woven organically into the central composition`.
+- **Khuyết điểm thủ công bắt buộc:** `unpolished painter-printmaker brush bristles and charcoal smudges`, `matte lithograph ink grain`, `raw organic paper collage edges`.
+- **Hòa chữ tiếng Việt:** `short expressive hand-painted brush or rough stencil headline woven straight into the negative space of the central metaphor`.
+- **Bảng màu kỷ luật (3 màu):** Nền giấy kem cũ + đen mực + 1 sắc tương phản gắt (đỏ son, vàng nghệ hoặc xanh coban).
+
+---
+
+## TRỤC G — DI SẢN THỦ CÔNG Á–ÂU & VẬT LIỆU ĐẶC THÙ (*Heritage Craft & Tactile Surfaces*)
+
+### 23. Ukiyo-e / Shin-hanga Woodblock & Bokashi *(Mộc bản Á Đông chuyển sắc Bokashi)*
+- **Từ khóa vật lý cho Flow:** `traditional Japanese Shin-hanga woodblock print poster on fibrous handmade kozo mulberry washi paper`, `delicate carved cherry-wood keyblock outlines`, `hand-brushed water-based bokashi color gradations melting smoothly across sky or water`, `soft matte internal paper glow`.
+- **Khuyết điểm thủ công bắt buộc:** `long interlocking mulberry paper fibers visible in unprinted highlights`, `subtle baren hand-rubbed circular ink sheen and faint wood-grain imprint`, `slight 0.5mm multi-block registration variance`.
+- **Hòa chữ tiếng Việt:** `refined vertical or horizontal classic serif typography housed inside a crisp ruled woodblock cartouche with one small vermilion seal`.
+- **Bảng màu kỷ luật (4–5 sắc trầm):** Chàm cổ, hổ phách hoàng hôn, xanh rêu đá, trắng ngà washi, đỏ son triện nhỏ.
+
+### 24. Đông Hồ Folk Woodblock on Điệp Paper *(Tranh Dân Gian Đông Hồ trên Giấy Điệp)*
+- **Từ khóa vật lý cho Flow:** `authentic Vietnamese Dong Ho folk woodblock print poster on handmade Do paper brushed with shimmering matte crushed-seashell diep paste`, `bold sturdy hand-carved black outline keyblock`, `organic mineral and botanical pigment woodblock fills`, `flat archival overhead presentation`.
+- **Khuyết điểm thủ công bắt buộc:** `subtle pearlescent crushed-shell brush strokes across the ivory background`, `rough woodcut fiber grain and natural ink-block misregistration`, `raw deckled fibrous Do paper edges`.
+- **Hòa chữ tiếng Việt:** `sturdy woodblock-carved Vietnamese display serif capitals printed in bamboo-soot black ink within a clean traditional ruled border`.
+- **Bảng màu kỷ luật (4 màu dân gian):** Trắng ngà giấy điệp + đen than tre + đỏ sỏi son + vàng hoa hòe hoặc xanh chàm.
+
+### 25. Vietnamese Sơn Mài Lacquer & Eggshell Inlay *(Sơn Mài Mài Lì Khảm Vỏ Trứng & Quỳ Vàng)*
+- **Từ khóa vật lý cho Flow:** `flat straight-on archival photograph of traditional Vietnamese Son Mai lacquer painting on cured wooden panel`, `deep amber-black and cinnabar natural resin layers hand-burnished with charcoal to a soft satin-matte sheen`, `crushed ivory duck-eggshell crackle mosaic inlays and muted antique gold-leaf veins peeking through translucent lacquer`, `strictly 2D painterly plane, zero glossy 3D plastic reflections`.
+- **Khuyết điểm thủ công bắt buộc:** `irregular hand-crushed eggshell crackle seams`, `subtle antique gold-leaf foil fissures and sanded pigment halos`, `soft natural satin charcoal-polish micro-scratches`.
+- **Hòa chữ tiếng Việt:** `refined chiseled serif capitals in muted antique gold or warm eggshell ivory resting cleanly over deep amber-black lacquer negative space`.
+- **Bảng màu kỷ luật (3–4 sắc):** Đen cánh gián sâu + đỏ son trầm + trắng ngà vỏ trứng + vàng quỳ cổ điển.
+
+### 26. Portuguese Azulejo Hand-Painted Ceramic Tile Grid *(Gạch men gốm vẽ tay Cobalt & Rạn men Craquelure)*
+- **Từ khóa vật lý cho Flow:** `straight-on orthographic flat elevation of a hand-painted Portuguese Azulejo ceramic tile mural grid`, `milky opaque tin-glazed square terracotta tiles painted in rich cobalt-blue metal-oxide brushwork`, `delicate interlocking web of aged glaze craquelure and thin matte lime-grout grid lines`, `soft diffused natural daylight without harsh specular glare`.
+- **Khuyết điểm thủ công bắt buộc:** `fine web-like surface crazing cracks inside the glaze`, `slight cobalt ink absorption bleeding into milky tin glaze`, `subtle hand-cut tile edge unevenness and aged mortar seams`.
+- **Hòa chữ tiếng Việt:** `classic serif capitals hand-painted in deep cobalt oxide inside an ornamental ceramic tile ribbon border`.
+- **Bảng màu kỷ luật (2–3 màu):** Men thiếc trắng sữa + xanh cobalt (tùy chọn thêm 1 sắc vàng nghệ hoặc xanh ngọc bích).
+
+### 27. Suminagashi Paper Marbling *(Thủy ấn Suminagashi — Mực nổi trên nước)*
+- **Từ khóa vật lý cho Flow:** `authentic Japanese Suminagashi water-marbled print poster on soft absorbent cream mulberry paper`, `hypnotic concentric floating-ink ripples and delicate marbled fluid veins`, `serene minimalist negative space inside light ink rings`, `flat scanned fine-art print presentation`.
+- **Khuyết điểm thủ công bắt buộc:** `natural liquid ink tension breaks and feathered fluid ring edges`, `uneven matte ink absorption across paper fibers`, `gentle handmade deckle borders`.
+- **Hòa chữ tiếng Việt:** `ultra-clean hairline serif or light geometric sans typography floating cleanly in quiet uninked paper bands`.
+- **Bảng màu kỷ luật (2–3 sắc mực):** Nền giấy kem + mực chàm/xám khói + 1 màu nhận diện dịu.
+
+### 28. Indigo Sashiko & Batik Wax-Resist Textile *(Vải chàm khâu tay Sashiko / Nhuộm sáp rạn Batik)*
+- **Từ khóa vật lý cho Flow:** `flat overhead studio photograph of indigo-dyed raw cotton fabric decorated with crisp white Sashiko running-stitch geometric patterns and organic Batik wax-resist crackle veins`, `tactile quilted linen texture under soft directional side light`.
+- **Khuyết điểm thủ công bắt buộc:** `visible hand-woven slub cotton weave and faint frayed thread tails`, `irregular hand-dyed indigo vat gradients and fine wax-crackle dye veins`, `subtle fabric ripples around stitched lines`.
+- **Hòa chữ tiếng Việt:** `crisp raised ivory-white cotton stitched capitals or wax-resist block lettering contrasting cleanly against deep natural indigo`.
+- **Bảng màu kỷ luật (3 sắc):** Nền chàm tự nhiên + chỉ/nét trắng ngà mộc + 1 điểm nhấn đất nung hoặc vàng mù tạt.
+
+### 29. Flat 2D Stained Glass & Cloisonné Elevation *(Ô Kính Chì Màu & Khảm Ngăn Cloisonné Phẳng 2D)*
+- **Từ khóa vật lý cho Flow:** `flat 2D straight-on architectural elevation of a handcrafted stained-glass and cloisonné panel diagram`, `bold dark matte lead-came structural grid dividing translucent mineral-tinted glass panes`, `even soft backlighting illuminating subtle seedy-glass air bubbles and hand-rolled glass ripples`, `zero 3D beveled plastic and zero room perspective`.
+- **Khuyết điểm thủ công bắt buộc:** `tiny trapped glass air bubbles and striated hand-blown waves`, `slight hand-soldered lead joint variations`, `subtle mineral pigment density shifts within each glass piece`.
+- **Hòa chữ tiếng Việt:** `high-contrast cream or dark ink capitals housed cleanly inside dedicated opaque ivory or dark-bordered glass title panes`.
+- **Bảng màu kỷ luật (4–5 sắc kính):** Đen chì khung + trắng sữa mờ + 3 sắc kính khoáng hài hòa (hổ phách, xanh ngọc lục bảo, xanh coban).
+
+---
+
+## TRỤC H — ĐỒ HỌA THÔNG SỐ, BIỂU TƯỢNG & CHỨNG TỪ LƯU TRỮ (*Data Pictograms, Patents & Archival Bento*)
+
+### 30. Isotype Pictogram System *(Hệ Biểu Tượng Đếm Trực Quan Isotype — Gerd Arntz)*
+- **Từ khóa vật lý cho Flow:** `authentic 1930s Viennese Isotype infographic poster printed in matte woodcut ink on warm uncoated cream ledger paper`, `repeating horizontal rows of stark reductive geometric pictograms inspired by Gerd Arntz woodcuts for instant visual quantity comparison`, `crisp grid dividers and bold concise typographic labels`, `flat archival print presentation`.
+- **Khuyết điểm thủ công bắt buộc:** `subtle woodblock ink texture inside sharp pictogram silhouettes`, `faint uncoated paper fiber grain and hairline ruled printing lines`, `slight vintage letterpress ink edge softness`.
+- **Hòa chữ tiếng Việt:** `bold geometric sans numerical headline at top paired with crisp left-aligned row labels counting each pictogram tier`.
+- **Bảng màu kỷ luật (3 màu):** Giấy kem sổ cái + đen mực khắc gỗ + đúng 1 màu nhấn thương hiệu hoặc đỏ son để tách tỷ lệ.
+
+### 31. USPTO Exploded Patent & Botanical Field Plate *(Bản Vẽ Sáng Chế Phân Rã / Tiêu Bản Thực Vật)*
+- **Từ khóa vật lý cho Flow:** `archival technical patent drawing and scientific field-plate poster on aged ivory cotton rag paper`, `crisp India-ink isometric exploded-view diagram with dotted projection axes, figure callouts (FIG. 1, A, B, C), and delicate ink stipple shading`, `optional translucent botanical watercolor wash on focal specimen`, `clean ruled margin border`.
+- **Khuyết điểm thủ công bắt buộc:** `fine fountain-pen stipple dots and hand-inked cross-hatching`, `aged archival rag paper edge warmth and subtle foxing specks`, `slight mechanical drafting pen line-weight texture`.
+- **Hòa chữ tiếng Việt:** `classical engraved serif title paired with crisp typewriter monospace figure callouts wired directly to exploded product components`.
+- **Bảng màu kỷ luật (2–4 sắc):** Nền giấy ngà cổ + mực đen/nâu sepia + tối đa 1–2 màu nước loang nhẹ hoặc màu nhận diện hãng.
+
+### 32. Archival Bento Ledger & Receipt Ephemera *(Bento Lưới Hóa Đơn, Sổ Cái & Con Dấu Lưu Trữ)*
+- **Từ khóa vật lý cho Flow:** `tactile archival bento-grid editorial poster composed of neatly arranged physical paper ephemera on warm manila archival board`, `modular ruled ledger cards, thermal paper receipt strips, perforated inventory tags, and red rubber ink-pad approval stamps`, `structured sans-serif headings paired with crisp typewriter monospace metrics`, `flat overhead copy-stand lighting`.
+- **Khuyết điểm thủ công bắt buộc:** `authentic rubber-stamp ink bleeding and broken letter edges`, `perforated tear-notch paper serrations and subtle thermal-paper curl`, `faint carbon-copy smudge and recycled cardboard fibers`.
+- **Hòa chữ tiếng Việt:** `high-contrast grotesque sans headline inside the primary bento card paired with crisp typewriter monospace line items and bold red rubber-stamped metric seals`.
+- **Bảng màu kỷ luật (4 sắc):** Bìa manila ấm + giấy hóa đơn trắng ngà + mực đen máy chữ + đỏ dấu mộc (hoặc thay bằng màu nhận diện hãng).
+
+---
+
+## BẢNG CHỌN NHANH CHẤT LIỆU THEO NHU CẦU (14 CORE + 18 EXTENDED)
+
+| Nhu cầu / Chủ đề | Lựa chọn Lõi (14 Core — Mặc định) | Lựa chọn Mở rộng (18 Extended — Tạo khác biệt) |
 | :--- | :--- | :--- |
-| **Bảo hiểm, Tài chính, Y tế, Giáo dục khách hàng** | 06. Editorial Ink Comic (Mode 2) / 14. Modular Spec Card (Mode 3) | 13. Technical Blueprint (Mode 3) / 01. Paper-Cut (Mode 1) |
-| **Công nghệ, Thiết bị, Cơ khí, Kiến trúc, Thông số** | 13. Technical Blueprint & Schematic (Mode 3) | 07. 2–3 Color Risograph / 14. Modular Spec Card |
-| **F&B, Cà phê, Tiệm bánh, Nông sản, Bao bì** | 04. Matte Editorial Gouache / 13. Blueprint mặt cắt tầng vị | 05. Colored Pencil & Ink / 08. Linocut |
-| **Carousel Social, Workshop, Phá định kiến** | 06. Editorial Ink Comic (Mode 2) / 10. Copperplate Diagram | 07. Risograph / 02. Torn Collage |
-| **Văn hóa, Di sản, Trà đạo, Nghệ thuật thủ công** | 08. Linocut & Woodblock / 12. Hand Embroidery | 11. Sumi-e Ink Wash / 09. Watercolor & Ink |
-| **Thời trang, Âm nhạc, Tuyên ngôn thương hiệu** | 03. Painted-Paper Cut-Outs / 07. Risograph | 10. Copperplate Etching / 01. Paper-Cut |
+| **Bảo hiểm, Tài chính, Y tế, Giáo dục khách hàng** | 06. Editorial Ink Comic / 14. Modular Spec Card / 13. Technical Blueprint | 30. Isotype Pictogram / 32. Archival Bento Ledger / 20. Swiss Grid / 18. Scratchboard |
+| **Công nghệ, Thiết bị, Cơ khí, Kiến trúc, Thông số** | 13. Technical Blueprint & Schematic / 07. Risograph | 31. USPTO Exploded Patent / 20. Swiss Grid / 19. Ligne Claire |
+| **F&B, Cà phê, Tiệm bánh, Nông sản, Bao bì** | 04. Matte Gouache / 05. Colored Pencil & Ink / 08. Linocut | 15. Letterpress Wood-Type / 24. Đông Hồ / 26. Azulejo / 31. Botanical Field Plate |
+| **Carousel Social, Workshop, Phá định kiến** | 06. Editorial Ink Comic / 10. Copperplate / 02. Torn Collage | 19. Ligne Claire / 22. Polish School of Posters / 30. Isotype / 32. Bento Ledger |
+| **Văn hóa, Di sản, Trà đạo, Nghệ thuật thủ công** | 08. Linocut / 12. Hand Embroidery / 11. Sumi-e / 09. Watercolor | 23. Ukiyo-e Bokashi / 24. Đông Hồ Giấy Điệp / 25. Sơn Mài / 28. Sashiko & Batik |
+| **Thời trang, Mỹ phẩm thiên nhiên, Tuyên ngôn thương hiệu** | 03. Painted-Paper Cut-Outs / 07. Risograph / 01. Paper-Cut | 16. Cyanotype Herbarium / 17. Pochoir Art Deco / 21. Mid-Century WPA / 27. Suminagashi / 29. Stained Glass 2D |

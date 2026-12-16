@@ -72,7 +72,7 @@ Model hiện đại (Google Flow / Nano Banana 3) render dấu tiếng Việt r�
 | 1 | **Đúng luật hình người** | 0 người chụp ảnh thật, 0 nhân vật/bàn tay 3D CGI (chỉ cho phép nhân vật vẽ tay/cắt giấy phẳng 2D hoặc tuyến nét giải phẫu Blueprint khi cần). |
 | 2 | **Độ dài chuẩn theo Mode** | Nằm gọn trong khung Mode đã chọn: **Mode 1 (`130–185 từ`)**, **Mode 2 (`160–225 từ`)**, **Mode 3 (`190–265 từ`)** — ghép `Style Lock Block` 50–60 từ + nội dung phân tầng. |
 | 3 | **Sạch định dạng** | Không lẫn `--ar`, `--v`, `--style raw`, `[placeholder]`, không có từ trong mục *Prompt Poison*. |
-| 4 | **Chất liệu / Hệ đồ họa đơn nhất** | Chọn rõ 1 công thức trong 14 công thức tại [`guides/craft_styles.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/guides/craft_styles.md) hoặc 1 thẻ DNA, không trộn lộn 3–4 trường phái. |
+| 4 | **Chất liệu / Hệ đồ họa đơn nhất** | Chọn rõ 1 công thức trong 32 công thức (14 lõi + 18 mở rộng) tại [`guides/craft_styles.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/guides/craft_styles.md) hoặc 1 thẻ DNA, không trộn lộn 3–4 trường phái. |
 | 5 | **Chi tiết xúc giác hoặc kỹ thuật thật** | Có ít nhất **2 khuyết điểm thủ công** (giấy xơ, nét bút rung, lệch bản in, vết cọ) hoặc **2 chi tiết drafting thật** (lưới tọa độ, thước chia vạch, đường gióng kỹ thuật với #13 Blueprint). |
 | 6 | **Ánh sáng, Logo & Kết cấu đầy đặn** | Nêu rõ 1 hướng sáng hợp lý + gọi đích danh **Logo chính thức của đúng thương hiệu đề bài** (kèm file trong `assets/`) + bố cục chặt chẽ từ Header đến Footer, không bỏ trống 25% đầu ảnh. |
 | 7 | **Bảng màu kỷ luật & Tương phản chữ** | Giới hạn **3–5 sắc giấy/mực** khớp màu thương hiệu đề bài + phối **2 màu tương phản** (hoặc thanh highlight nền đặc) tách rõ tiêu đề chính khỏi chữ phụ. |
@@ -99,7 +99,7 @@ Chỉ kích hoạt khi người dùng gửi ảnh đã tạo từ Google Flow (h
 ### Chọn 1 trong 3 chế độ sửa
 - **`LOCAL_REPAIR` (Vá cục bộ):** Ý tưởng, mật độ thông tin và chất liệu đã đúng hướng, chỉ lỗi thực thi (nhòe dấu tiếng Việt ở hộp nhỏ, lệch nhãn vật thể, bề mặt hơi nhựa, bóng đổ lệch, sai tỷ lệ logo). → Giữ nguyên cốt lõi prompt, chỉ vá đúng mệnh đề gây lỗi.
 - **`REBUILD` (Làm lại hướng mới):** Ảnh mượt về kỹ thuật nhưng thông tin quá ít/nhạt, ý tưởng không truyền đúng lực thuyết phục hoặc nhìn còn mùi AI. → Nâng Mode thông tin (vd: từ Mode 1 lên Mode 2/3), đổi ẩn dụ trực quan hoặc cấu trúc lại tiêu đề.
-- **`STYLE_PIVOT` (Đổi chất liệu / Hệ đồ họa):** Khi người dùng yêu cầu giữ nguyên nội dung nhưng đổi sang phong cách khác → đề xuất nhanh **3 hướng** từ 14 công thức (ghi rõ: *Cảm giác / Vì sao hợp / Sửa được gì so với ảnh hiện tại* + chọn 1 hướng mạnh nhất) trước khi viết prompt cuối.
+- **`STYLE_PIVOT` (Đổi chất liệu / Hệ đồ họa):** Khi người dùng yêu cầu giữ nguyên nội dung nhưng đổi sang phong cách khác → đề xuất nhanh **3 hướng** từ 32 công thức (phối hợp giữa 14 lõi và 18 mở rộng, ghi rõ: *Cảm giác / Vì sao hợp / Sửa được gì so với ảnh hiện tại* + chọn 1 hướng mạnh nhất) trước khi viết prompt cuối.
 
 ### Khuôn Phản Hồi Bắt Buộc Khi Sửa Ảnh (`LOCAL_REPAIR` / `REBUILD`)
 Trình bày cực gọn gồm đúng 4 phần, rồi xuất **DUY NHẤT 1 bản prompt đầy đủ đã vá** (không bắn nhiều phiên bản gây rối):
