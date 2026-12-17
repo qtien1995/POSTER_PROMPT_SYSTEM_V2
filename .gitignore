@@ -31,3 +31,6 @@ __pycache__/
 .pytest_cache/
 .venv/
 venv/
+
+# V11 harvest inbox (transient review area)
+library/dna/inbox/

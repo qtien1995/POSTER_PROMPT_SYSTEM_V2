@@ -1,14 +1,8 @@
-# Thư Mục Dự Án (`jobs/` — V10.0)
+# Thư Mục Dự Án (`jobs/` · V11)
 
-Mỗi dự án được lưu gọn trong một thư mục riêng `jobs/<PROJECT_NAME>/` theo cấu trúc chuẩn:
+Mỗi dự án mới nằm gọn trong `jobs/<TEN_DU_AN>/` gồm tối đa 3 thành phần:
+- `brief.md` — Số liệu xác thực, brand kit tham chiếu (`library/brands/<brand>/`), dàn ý chữ Việt "vừa đủ" và Caption Facebook.
+- `MASTER_PROMPTS.md` — Prompt chuẩn Google Flow (đạt 8/8 Quality Gate), danh sách file kéo thả (Logo + DNA ref) và Caption hoàn chỉnh.
+- `samples/` — Ảnh chạy thử hoặc bản chốt đã kiểm định thực tế qua `read_file`.
 
-```text
-jobs/<PROJECT_NAME>/
-├── brief.md              # Định dạng (Single / Carousel 4 khung), màu thương hiệu & copy tối giản
-├── MASTER_PROMPTS.md     # Prompt gọn 100–160 từ (đạt 8/8 Anti-Slop Gate) cho Google Flow
-├── assets/               # Logo chính thức, tài liệu thương hiệu (nếu có)
-├── refs/                 # Ảnh tham chiếu riêng của dự án (nếu có)
-└── samples/              # Ảnh chạy thử & bản chốt đã soi qua read_file
-```
-
-Không để file rời rạc ở thư mục gốc `jobs/` hay gốc workspace; không tạo bản sao trùng song song (`*_with_logo`, `*_final_v2`).
+*(Các dự án demo đời V9/V10 cũ đã được lưu gọn trong `git tag v10.6-archive` để giữ workspace sạch và không gây nhiễu quy chuẩn V11.)*

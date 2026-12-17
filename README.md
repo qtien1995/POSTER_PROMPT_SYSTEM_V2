@@ -1,66 +1,62 @@
-# TACTILE CRAFT & VISUAL DNA STUDIO V10.5
+# VISUAL DNA STUDIO V11
 
-Hệ thống **tự nghiên cứu sản phẩm sâu, thiết kế kiến trúc thông tin 3 chế độ (130–265 từ), học Visual DNA từ ảnh mẫu & định hình 32 phong cách thủ công / đồ họa thông số (14 lõi + 18 mở rộng)** tối ưu trực tiếp cho **Google Flow (Nano Banana 3)** và **Antigravity (`image-generator` / `gemini-nano-banana-3`)**, áp dụng linh hoạt cho mọi thương hiệu và ngành nghề.
-
----
-
-## Triết Lý V10.5 (Information-Rich Visual Storytelling & Tactile Craft)
-- **Không Người Chụp Thật & Không 3D CGI Nhân Vật:** Cấm tuyệt đối chân dung/bàn tay tả thực và nhân vật 3D nhựa bóng; **cho phép nhân vật vẽ tay / cắt giấy phẳng 2D** hoặc tuyến nét giải phẫu bản vẽ kỹ thuật khi hợp đề bài.
-- **3 Chế Độ Mật Độ Thông Tin (*Chấm dứt bệnh "tiết kiệm chữ vô hồn"*):** Chọn linh hoạt theo mục tiêu bài đăng — **Mode 1 (*Editorial Hook*, 30–55 từ VN · 130–185 từ prompt)**, **Mode 2 (*Storytelling & Annotated Diagram*, 45–85 từ VN · 160–225 từ prompt)** với gạch ý chốt `→` & nhãn gắn trực tiếp vào vật thể (*Diegetic Labels*), và **Mode 3 (*Product Spec Card & Technical Blueprint*, 65–110 từ VN · 190–265 từ prompt)** với 3 hộp thông số, 3 tầng thẻ ngang hoặc đường gióng `☑` + con dấu số liệu.
-- **32 Công Thức Chất Liệu & Đồ Họa (14 Lõi + 18 Mở Rộng):** Gồm 14 công thức lõi (12 thủ công + #13 Technical Blueprint + #14 Modular Paper-Cut Spec Card) và 18 phong cách mở rộng (In ấn cổ điển, Trường phái Poster kinh điển, Di sản Á–Âu và Isotype / Exploded Patent / Archival Bento Ledger), kết hợp **15 công thức tiêu đề giàu sức hút** và phối màu chữ 2 tầng tương phản.
-- **Một Kho Visual DNA Duy Nhất (`library/dna/`) + Chặn "AI Học AI":** Phân tách rõ **Ảnh tác phẩm người thật làm (`ai_generated: false`, `dna_role: "material"`)** và **Ảnh nguồn AI (`ai_generated: true`, `dna_role: "layout"`)** kèm **Style Lock Block (50–60 từ)** ở đầu mỗi thẻ.
-- **Tự Nghiên Cứu Sản Phẩm Sâu, Quy Trình Giao Tiếp 2 Nhịp Chốt & Mặc Định `PROMPT_ONLY`:** Không cố định thương hiệu cũ; nhận đầu vào từ ý tưởng, vật liệu sẵn có hoặc link web → **Nhịp chốt 1 (chốt nội dung)** → **Nhịp chốt 2 (chọn 1 hoặc cả 3 phong cách + chốt định dạng chuẩn Facebook: Bộ 4 ảnh `1:1` lưới 2×2 ô vuông hoặc Ảnh đơn/Carousel `4:5`)** → xuất `MASTER_PROMPTS.md` kèm file Logo chính thức.
+Hệ thống thiết kế hình ảnh **có gu, đa họ thẩm mỹ, nội dung "vừa đủ", gắn logo chuẩn theo từng hãng trên Google Flow (Nano Banana 3)** — kiến trúc **2 lớp**: lõi đa ngành + mô-đun chuyên sâu **Bảo hiểm Nhân thọ** (ưu tiên **Manulife** & **AIA**).
 
 ---
 
-## Cấu Trúc Workspace V10.5
+## Điểm Nâng Cấp Cốt Lõi V11
+- **5 Họ Thẩm Mỹ + 21 Ảnh DNA Người Thật Làm ([Mở Gallery chọn bằng mắt](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/library/dna/gallery.html)):** Mở rộng khỏi một gu thủ công nền kem sang **Thủ công/In ấn (`craft`) · Đồ họa Poster Hiện đại (`graphic`) · Minh họa Biên tập Đương đại (`editorial`) · Tĩnh vật Dàn dựng không người (`still_life`) · Đồ họa Thông số (`spec`)**. Xóa toàn bộ 6 ảnh DNA AI cũ.
+- **Tự Động Thu Thập Phong Cách Từ Pinterest Qua Chrome Của Bạn:** Quy trình `cua-driver` + `dna_vault.py inbox-fetch / inbox-sheet / inbox-promote / inbox-reject / gallery` lọc ảnh AI trước khi nạp kho.
+- **Brand Kit Một Nguồn Sự Thật ([`library/brands/`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/library/brands/README.md)):** Gom `logo_flow_whitebg.png` + bảng màu + **Logo Lock Phrase** của **Manulife**, **AIA**, Daiichi Life, Generali vào 1 chỗ duy nhất — không copy trùng qua từng job.
+- **Mô-Đun Bảo Hiểm Nhân Thọ ([`industries/life_insurance/playbook.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/industries/life_insurance/playbook.md)):** Kho ẩn dụ mới thay cho khiên/ô/tim/nhà sáo mòn + Cổng tuân thủ Luật KDBH 2022 / TT67 + mẫu Caption Facebook đi kèm để ảnh luôn giữ mức chữ **"vừa đủ"** (`35–65 từ VN/khung`).
+- **Bộ 4 Ảnh Chống Lặp Khuôn:** Khung `01/04` làm bìa Hero ít chữ, khác biệt bố cục hẳn Khung `02/04 → 04/04` để lưới 2×2 Facebook không giống 4 bản photocopy.
+
+---
+
+## Cấu Trúc Workspace V11
 
 ```text
 POSTER_PROMPT_SYSTEM_V2/
-├── AGENTS.md                           # Hiến pháp V10.5: Quy trình giao tiếp 2 nhịp chốt, 3 Mode, Luật hình người & PROMPT_ONLY
-├── README.md                           # Tổng quan & hướng dẫn lệnh nhanh
-├── CHANGELOG.md                        # Lịch sử nâng cấp V8 -> V9 -> V10.0 -> V10.5
+├── AGENTS.md                           # Hiến pháp V11: 5 họ thẩm mỹ, mật độ vừa đủ, 2 nhịp chốt
+├── README.md                           # Tổng quan & lệnh nhanh
+├── CHANGELOG.md                        # Lịch sử phiên bản (bản V10.6 lưu tại git tag v10.6-archive)
 ├── guides/
-│   ├── craft_styles.md                 # 32 công thức (14 lõi Trục A–D + 18 mở rộng Trục E–H) & Diegetic Labeling
-│   ├── dna_engine.md                   # Quy trình Học DNA từ 1 ảnh, Style Lock Block & săn tác phẩm thật
-│   ├── anti_slop.md                    # Lọc AI-Slop, 15 công thức tiêu đề, 3 Mode mật độ chữ & LOCAL_REPAIR
-│   └── studio_workflow.md              # Quy trình giao tiếp 2 nhịp chốt, 5 bước thực thi, bộ 4 ảnh & Nano Banana 3
-├── scripts/
-│   └── dna_vault.py                    # CLI thống nhất (5 lệnh: add, list, show, fusion-args, remove)
+│   ├── styles.md                       # 5 họ thẩm mỹ (39 công thức) & Diegetic Labeling
+│   ├── dna_engine.md                   # Học DNA từ 1 ảnh & săn Pinterest tự động qua Chrome
+│   ├── quality_gate.md                 # Chống mùi AI, mật độ chữ vừa đủ, Cổng 8/8 & sửa ảnh
+│   └── studio_workflow.md              # Quy trình 2 nhịp chốt, Carousel chống lặp & Google Flow
+├── industries/
+│   └── life_insurance/playbook.md      # Kho ẩn dụ mới, tuân thủ pháp lý VN & khung Caption
 ├── library/
-│   ├── dna/                            # Kho Visual DNA hợp nhất (images/, cards/, index.json, README.md)
-│   └── typography/                     # 12 nhóm font, phối chữ 2 màu, tem số liệu & svg_layering
-├── jobs/                               # Các dự án chuẩn: brief.md, MASTER_PROMPTS.md, assets/, refs/, samples/
-└── tests/                              # Bộ kiểm thử thực chất & Smoke Tests V10.5
+│   ├── brands/                         # Brand Kit & logo nền trắng chuẩn Google Flow (Manulife, AIA...)
+│   ├── dna/                            # 21 ảnh DNA người thật làm (images/, cards/, index.json, gallery.html)
+│   └── typography/MASTER_FONT_CATALOG.md
+├── scripts/dna_vault.py                # CLI quản lý DNA, Pinterest harvest inbox & sinh gallery.html
+├── jobs/                               # Dự án V11 (brief.md, MASTER_PROMPTS.md, samples/)
+└── tests/                              # Kiểm định tự động V11 & Smoke Tests
 ```
 
 ---
 
-## Hướng Dẫn Nhanh
+## Lệnh Nhanh
 
-### 1. Quản Lý Kho Visual DNA (`scripts/dna_vault.py`)
 ```bash
-# Nạp ảnh tác phẩm thủ công do người thật làm + tạo phôi thẻ DNA có Style Lock Block
-python scripts/dna_vault.py add "path/to/real_papercut.jpg" \
-  --name "real_papercut_01" \
-  --role material \
-  --medium papercut \
-  --tags "papercut,editorial,real_craft" \
-  --axes "materiality,lighting,shadows" \
-  --create-dna
-
-# Liệt kê kho DNA (thêm --real-only để lọc riêng tác phẩm do người thật làm)
-python scripts/dna_vault.py list
+# Xem danh sách 21 ảnh DNA người thật (lọc theo họ: craft | graphic | editorial | still_life | spec)
 python scripts/dna_vault.py list --real-only
+python scripts/dna_vault.py list --family still_life
 
-# Xem thông số & trích nhanh Style Lock Block để dán vào Google Flow
-python scripts/dna_vault.py show dna_002_linocut_woodblock_print
+# Lấy nhanh Style Lock Block + thông số của 1 thẻ DNA
+python scripts/dna_vault.py show dna_015_monochrome_sunlight_stilllife
 
-# Xuất gói 1–14 ảnh tham chiếu kèm Style Lock Block & cảnh báo nguồn AI
-python scripts/dna_vault.py fusion-args dna_004_lunar_serenity_flat_poster real_papercut_01
-```
+# Ghép bộ ảnh tham chiếu (ảnh DNA + Logo hãng) chuẩn kéo thả Google Flow
+python scripts/dna_vault.py fusion-args dna_015_monochrome_sunlight_stilllife library/brands/manulife/logo_flow_whitebg.png
 
-### 2. Kiểm Chứng Hệ Thống
-```bash
+# Quy trình săn Pinterest -> tạo contact sheet soi mắt -> nạp vào kho -> xuất gallery
+python scripts/dna_vault.py inbox-fetch <pin_url_1> <pin_url_2> --query "swiss poster" --family graphic
+python scripts/dna_vault.py inbox-sheet --cols 5 --rows 4
+python scripts/dna_vault.py inbox-promote 1 --name "dna_022_..." --family graphic --medium swiss_grid
+python scripts/dna_vault.py gallery
+
+# Chạy bộ kiểm định toàn vẹn V11
 python tests/test_studio_integrity.py
 ```

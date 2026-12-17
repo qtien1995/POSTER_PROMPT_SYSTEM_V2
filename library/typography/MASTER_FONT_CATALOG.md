@@ -1,7 +1,7 @@
-# MASTER FONT CATALOG & MULTI-GENRE TYPOGRAPHY SYSTEM (V10.5)
+# MASTER FONT CATALOG & MULTI-GENRE TYPOGRAPHY SYSTEM (V11)
 
-**Hệ thống phân loại & phối chữ cho Tactile Craft & Visual DNA Studio V10.5** — hỗ trợ dịch dáng chữ sang chất liệu thủ công & bản vẽ thông số (giấy cắt, cọ gouache, bản khắc mộc bản, mực Riso, bản vẽ Blueprint, thẻ mô-đun) và chuẩn hóa chữ tiếng Việt có dấu 100%.  
-*(Lưu ý mật độ chữ theo 3 Mode trên Google Flow: **Mode 1 Editorial Hook** 30–55 từ VN · **Mode 2 Storytelling & Diagram** 45–85 từ VN kèm gạch ý ngắn `→` & nhãn trên vật thể · **Mode 3 Product Spec Card & Blueprint** 65–110 từ VN chia ô/đường gióng rõ ràng; mọi chữ tiếng Việt giữ nguyên 100% chính tả và dấu thanh.)*
+**Hệ thống phân loại & phối chữ cho Visual DNA Studio V11** — hỗ trợ phối chữ đồng bộ qua cả **5 họ thẩm mỹ** (Thủ công/In ấn, Đồ họa Poster hiện đại, Minh họa biên tập đương đại, Tĩnh vật dàn dựng, Đồ họa thông số) và chuẩn hóa 100% dấu thanh tiếng Việt.
+*(Mật độ chữ "vừa đủ" trên Google Flow: **Tối Giản / Hero** 20–40 từ VN · **Cân Bằng — Mặc định** 35–65 từ VN · **Thông Số gọn** tối đa 55–80 từ VN; chi tiết dài chuyển xuống Caption Facebook.)*
 
 ---
 

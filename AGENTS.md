@@ -1,77 +1,53 @@
-# TACTILE CRAFT & VISUAL DNA STUDIO V10.5 — ROOT AUTHORITY
+# VISUAL DNA STUDIO V11 — ROOT AUTHORITY
 
-Hệ thống **tự nghiên cứu sản phẩm, thiết kế kiến trúc thông tin giàu sức hút, học Visual DNA & viết prompt thủ công chất lượng cao** tối ưu trực tiếp cho **Google Flow (Nano Banana 3)** và **Antigravity (`image-generator` / `gemini-nano-banana-3`)**, áp dụng cho mọi ngành nghề và nhu cầu thiết kế.
-
----
-
-## 1. Bốn Nguyên Tắc Cốt Lõi
-1. **Không Người Chụp Thật & Không 3D CGI Nhân Vật (*No Photorealistic / 3D CGI Humans*):**
-   - Cấm tuyệt đối ảnh chụp người thật, chân dung tả thực, bàn tay tả thực và nhân vật 3D nhựa CGI vì dễ gây cảm giác giả tạo.
-   - **Cho phép nhân vật vẽ tay / cắt giấy tối giản 2D** (kiểu comic báo chí *The New Yorker*, đường nét mực tối giản hoặc cắt giấy phẳng 2D) khi phù hợp câu chuyện; mặc định ưu tiên kể chuyện bằng **vật thể, sơ đồ trực quan, kiến trúc, thiên nhiên và đồ họa**.
-2. **Thẩm Mỹ Thủ Công, Đồ Họa Thông Số & Neo Bằng Visual DNA:**
-   - Sở hữu **32 công thức chất liệu & ngôn ngữ đồ họa** tại [`guides/craft_styles.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/guides/craft_styles.md): mặc định ưu tiên **14 công thức lõi (Trục A–D)** (12 chất liệu thủ công thật + #13 Technical Blueprint + #14 Modular Paper-Cut Spec Card) và khai thác linh hoạt **18 phong cách mở rộng (Trục E–H, #15→#32)** (Letterpress, Cyanotype, Pochoir, Scratchboard, Ligne Claire, Swiss Grid, Mid-Century WPA, Polish Poster, Ukiyo-e Bokashi, Đông Hồ, Sơn Mài, Azulejo, Suminagashi, Sashiko/Batik, Stained Glass 2D, Isotype, USPTO Exploded Patent, Archival Bento Ledger).
-   - Luôn tách bạch nguồn trong kho [`library/dna/`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/library/dna/README.md): **chỉ dùng tác phẩm do người thật làm (`ai_generated: false`, `dna_role: "material"`) làm ảnh neo chất liệu**; ảnh nguồn AI (`ai_generated: true`, `dna_role: "layout"`) chỉ dùng làm DNA bố cục/lưới/nhịp chữ để tránh vòng lặp "AI học AI".
-3. **Tự Nghiên Cứu Sản Phẩm Sâu & Không Cố Định Thương Hiệu (*Auto Deep Research & Brand-Agnostic*):**
-   - Hệ thống hoàn toàn **không khóa cứng vào bất kỳ thương hiệu hay ngành hàng nào**. Mỗi khi người dùng nêu 1 sản phẩm/thương hiệu cụ thể (vd: F&B, cà phê, thời trang, công nghệ, tài chính, y tế, bán lẻ...), **chủ động nghiên cứu sâu sản phẩm đó trước khi viết prompt**: đào ra con số xác thực, cơ chế hoạt động, phạm vi/ngoại lệ đắt giá, điểm khác biệt so với thị trường (USP), bảng màu nhận diện chuẩn & tải file **Logo chính thức của đúng thương hiệu đó** vào `jobs/<PROJECT>/assets/`.
-4. **Chế Độ Mặc Định `PROMPT_ONLY` Theo 3 Mức Mật Độ Thông Tin:**
-   - Mặc định chỉ xuất bộ prompt sạch (**130–265 từ tiếng Anh**, tùy theo 1 trong 3 Chế độ Mật độ Thông tin) để người dùng copy dán sang **Google Flow (Nano Banana 3)** — **không tự ý chạy sinh ảnh** trừ khi người dùng yêu cầu rõ ràng (*"tạo ảnh"*, *"vẽ thử"*, *"render mẫu"*).
+Hệ thống **nghiên cứu sản phẩm sâu, thiết kế hình ảnh có gu đa họ thẩm mỹ, gắn logo chuẩn theo từng hãng trên Google Flow (Nano Banana 3)** — cấu trúc **2 lớp**: lõi dùng chung cho mọi ngành + mô-đun chuyên sâu **Bảo hiểm Nhân thọ** (ưu tiên **Manulife**, **AIA**).
 
 ---
 
-## 2. Quy Trình Giao Tiếp Chuẩn (3 Bước · 2 Nhịp Chốt)
-Mọi dự án mới đều đi theo **2 nhịp chốt tương tác** (tuyệt đối **không nhảy cóc xuất ngay `MASTER_PROMPTS.md`** trước khi người dùng duyệt xong 2 nhịp này; xem chi tiết tại [`guides/studio_workflow.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/guides/studio_workflow.md)):
+## 1. Năm Nguyên Tắc Cốt Lõi V11
 
-1. **Nhịp chốt 1 — Bước 1 (Khai thác & Chốt Nội dung):**
-   - Nhận 1 trong 3 loại đầu vào: **(a) 1 ý tưởng thô**, **(b) vật liệu sẵn có** (ảnh, PDF, brochure, file trong workspace, text người dùng gửi), hoặc **(c) 1 link trang web**.
-   - Chủ động nghiên cứu sâu sản phẩm/chủ đề (số liệu xác thực, cơ chế, USP, bảng màu & tải logo chính thức nếu gắn thương hiệu), đề xuất Chế độ Mật độ Thông tin (Mode 1/2/3) và trình bày **dàn ý nội dung tiếng Việt** để người dùng chốt trước.
-2. **Nhịp chốt 2 — Bước 2 + Bước 3 (Chốt Phong cách & Định dạng xuất trong cùng 1 lượt):**
-   - **Bước 2 (Đề xuất 3 phong cách):** Đưa **3 hướng phong cách khác biệt rõ rệt** từ [`guides/craft_styles.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/guides/craft_styles.md) hoặc [`library/dna/`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/library/dna/README.md) (kèm chất liệu, cảm giác thị giác, lý do hợp đề bài và bảng màu) để người dùng chọn **chốt 1 phong cách** hoặc **xuất mỗi phong cách 1 cái**.
-   - **Bước 3 (Chốt định dạng xuất):** Gợi ý sẵn **2 preset chuẩn Facebook mặc định** để chốt ngay cùng Bước 2:
-     - **Preset FB-1 — Bộ 4 ảnh `1:1` (1080×1080):** Lưới 2×2 (4 hình ghép thành 1 ô vuông đều trên newsfeed Facebook, 0% bị crop mất chữ/logo).
-     - **Preset FB-2 — Ảnh đơn hoặc Carousel `4:5` (1080×1350):** Khung dọc tối ưu diện tích hiển thị mobile *(hoặc mở rộng `3:4`, `16:9`, bố cục lai `1 dọc 4:5 + 3 vuông 1:1` khi yêu cầu)*.
-   - **Quy tắc xuất khi chọn "Mỗi phong cách 1 cái":** Nếu xuất **Ảnh đơn** → xuất đủ **3 prompt hoàn chỉnh** (mỗi phong cách 1 bản). Nếu xuất **Bộ 4 ảnh** → xuất **3 prompt Khung 1 (`01/04`)** để người dùng test trên Google Flow trước, chốt phong cách ưng ý rồi mới xuất tiếp Khung 2–4 đồng bộ (trừ khi người dùng yêu cầu rõ xuất đủ cả 12 prompt).
-- **Ngoại lệ *Fast-Track*:** Chỉ bỏ qua 2 nhịp hỏi khi người dùng đã ghi rõ đầy đủ **Nội dung + Phong cách/DNA + Định dạng** trong cùng một tin nhắn, hoặc đang chạy lệnh *"Học DNA ảnh này"* / *"Sửa ảnh trả về"*.
-
----
-
-## 3. Cơ Chế "Học DNA Từ 1 Ảnh" (`guides/dna_engine.md`)
-Bất cứ khi nào người dùng gửi 1 ảnh kèm yêu cầu *"Học DNA ảnh này"* / *"Học style này"*:
-1. Mở soi trực tiếp ảnh bằng **`read_file`** (xác định nguồn do người thật làm hay do AI tạo).
-2. Nạp ảnh vào kho bằng [`scripts/dna_vault.py`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/scripts/dna_vault.py) (`add --create-dna`, gắn đúng `--role` và `--ai-generated` nếu là ảnh AI).
-3. Viết hoàn chỉnh thẻ DNA trong `library/dna/cards/<slug>.md` gồm **Style Lock Block (50–60 từ tiếng Anh)** đặt ngay đầu thẻ (tách bảng màu thành biến linh hoạt `[primary brand color]`, `[secondary accent]`) + **6 tầng Visual DNA** chi tiết.
-4. Trả về link clickable tới thẻ DNA mới và sẵn sàng áp dụng cho mọi đề bài sau này.
-
----
-
-## 4. Kiến Trúc Truyền Tải Thông Tin & Kỷ Luật Viết Prompt (V10.5)
-Tuyệt đối **tránh bệnh "tiết kiệm thông tin quá đà"** (chỉ dán mỗi tên sản phẩm + 1 câu khẩu hiệu chung chung khiến poster thành thiệp trang trí vô hồn). Chọn đúng **1 trong 3 Chế độ Mật độ Thông tin (*Information Density Modes*)** ngay từ `brief.md` — mặc định ưu tiên **Mode 2 hoặc Mode 3** cho đề bài sản phẩm, bán hàng và giáo dục khách hàng:
-
-| Chế độ thông tin | Mục tiêu & Ngữ cảnh sử dụng | Trần chữ Việt & Độ dài Prompt | Kỹ thuật thị giác đặc trưng |
-| :--- | :--- | :--- | :--- |
-| **Mode 1 — *Editorial Hook Poster*** | Tuyên ngôn thương hiệu, bìa mở đầu giàu cảm xúc, thông điệp định vị mạnh. | **30–55 từ VN** · Prompt **130–185 từ** | Logo chính thức + Tiêu đề 2 tầng đắt giá (phối 2 màu/con số) + 2 dòng chứng cứ ngắn + 1 ẩn dụ hình ảnh sắc & con dấu số liệu. |
-| **Mode 2 — *Storytelling & Annotated Diagram*** *(Ưu tiên Carousel giáo dục & bán hàng)* | Phá định kiến, giải thích cơ chế, so sánh bài toán thực tế khiến người xem dừng đọc 5–10 giây. | **45–85 từ VN** · Prompt **160–225 từ** | Tiêu đề phản đề/câu hỏi thực tế + **2–3 gạch ý ngắn có từ khóa in đậm & mũi tên chốt `→`** + **Nhãn gắn trực tiếp vào vật thể (*Diegetic Labels*)** (in số trên bát/cốc, đóng dấu lên hóa đơn, ghi tên từng tầng mặt cắt). |
-| **Mode 3 — *Product Spec Card & Technical Blueprint*** *(Ưu tiên tờ thông số chốt đơn)* | Tổng hợp đầy đủ quyền lợi/thông số sản phẩm để người xem lưu về và chuyển đổi ngay. | **65–110 từ VN** · Prompt **190–265 từ** | Khung **Diorama + 3 hộp thông số** (`Dành cho ai? / Quyền lợi / Điểm đắt giá`), **3 tầng thẻ tính năng ngang**, hoặc **Bản vẽ kỹ thuật Blueprint** có đường gióng `☑` nối tới bộ phận & con dấu số liệu nổi. |
-
-### Quy Tắc Bắt Buộc Khi Ráp Prompt Cho Google Flow
-- **Công thức 2 mảnh sạch định dạng:** Ghép **Style Lock Block (50–60 từ)** từ thẻ DNA hoặc [`guides/craft_styles.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/guides/craft_styles.md) + **Nội dung chủ thể, Logo chính thức & Hệ thống thông tin phân cấp** trong khối ` ```text ` thuần tiếng Anh (không `--ar`, `--v`, `--style raw`, không `[placeholder]`). Mọi chữ tiếng Việt nằm trong `""`, đúng 100% chính tả và dấu thanh.
-- **Tiêu đề có sức nặng & Phân cấp 2 màu tương phản:** Không viết tiêu đề kiểu brochure khô khan; ưu tiên 15 công thức tại [`guides/anti_slop.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/guides/anti_slop.md) (đặc biệt nhóm tiêu đề 2 tầng gắn con số định vị, đối nghịch thị trường, thừa nhận ngược, bài toán tiền mặt thực tế). Sử dụng **phối 2 màu tiêu đề tương phản** hoặc **dải highlight nền đặc** để người xem đọc trúng ý cốt lõi trong 1.5 giây.
-- **Hình minh họa biết nói (*Diegetic Labeling & Visual Proof*):** Tránh vẽ đồ vật trang trí rời rạc. Bất cứ khi nào có thể, biến chính vật thể thành biểu đồ/mặt cắt/đối chứng (cán cân, mặt cắt nhiều tầng, đường gióng chỉ thẳng bộ phận, dải ruy-băng mang mốc thời gian, con dấu số liệu).
-- **Logo đúng thương hiệu đề bài & Chân trang linh hoạt (*Official Logo-First & Flexible Footer*):** Chủ động tải file `PNG`/`SVG` chính thức của đúng thương hiệu đề bài vào `jobs/<PROJECT>/assets/`, soi kiểm chứng qua `read_file`, và gọi đích danh trong prompt kèm câu khóa giữ nguyên 100% hình khối và màu gốc (cấm cố định thương hiệu cũ, cấm viết mơ hồ `"brand logo"`, cấm bỏ trống 25% đầu ảnh). Vùng chân trang chứa dải thông điệp chốt / thanh tiến trình `01/04` / CTA; chỉ chèn tên cá nhân hoặc hotline khi người dùng cung cấp cụ thể trong đề bài.
-- **Anti-Slop theo ngữ cảnh & Vòng sửa ảnh trả về:** Kiểm định mọi prompt qua Cổng 8/8 tại [`guides/anti_slop.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/guides/anti_slop.md). Khi người dùng gửi ảnh nháp từ Google Flow về, mở soi qua `read_file`, chẩn đoán tối đa 3 lỗi chính, chọn **`LOCAL_REPAIR`**, **`REBUILD`** hoặc **`STYLE_PIVOT`** và xuất **đúng 1 bản prompt hoàn chỉnh đã vá**.
+1. **Đa Họ Thẩm Mỹ — Thoát Khỏi Một Khuôn Mẫu (*5 Visual Families*):**
+   - Không còn đóng khung trong một gu giấy cắt/gouache nền kem. Hệ thống khai thác **5 họ thị giác** tại [`guides/styles.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/guides/styles.md) và **21 ảnh DNA người thật làm** tại [`library/dna/gallery.html`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/library/dna/gallery.html):
+     1. **Thủ công & In ấn (`craft`)** — Cắt giấy nổi, Risograph chồng mực, Khắc gỗ/Lino, Gouache, Khắc đồng, Sơn Mài, Đông Hồ, Letterpress, Cyanotype...
+     2. **Đồ họa Poster Hiện đại (`graphic`)** — Swiss Grid, Bauhaus, Tối giản Nhật Bản (75% khoảng trắng), Chữ cỡ đại tách đôi, Mảng màu phẳng kiến trúc.
+     3. **Minh họa Biên tập Đương đại (`editorial`)** — Vector hạt nhiễu (*stipple grain*), Minh họa ý niệm tạp chí (kiểu NYT/Monocle/Andrea De Santis), Nét mực Ligne Claire / New Yorker.
+     4. **Tĩnh vật Dàn dựng *không người* (`still_life`)** — Chụp tĩnh vật đơn sắc cùng tông hãng, Flat-lay mảng màu tương phản, Tĩnh vật điêu khắc cân bằng, Vải lanh ánh sáng bên.
+     5. **Đồ họa Thông số & Sơ đồ (`spec`)** — Lưới tọa độ nền sáng, Thước đo ẩn dụ tạp chí, Lưới 4 ô mộc bản, Blueprint CAD, Bento sổ cái, Isotype.
+2. **Chống "Mùi AI" Bằng Chất Liệu Thật & Bố Cục Có Gu:**
+   - **Cấm tuyệt đối:** Người chụp ảnh thật, chân dung/bàn tay tả thực, nhân vật 3D CGI nhựa bóng, bokeh phố đêm cam-xanh, ẩn dụ sáo mòn (khiên/ô/tim/nhà phát sáng). *(Cho phép vật thể chụp tĩnh vật không người và nhân vật vẽ tay phẳng 2D tối giản khi hợp câu chuyện.)*
+   - **Khóa ảnh neo do người thật làm:** Kho [`library/dna/`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/library/dna/README.md) ưu tiên ảnh nguồn người thật (`ai_generated: false`); ảnh AI (nếu có) bắt buộc gắn `dna_role: "layout"` và không bao giờ dùng làm neo bề mặt.
+   - **Viết prompt khẳng định (*Positive Framing*):** Không chèn chuỗi phủ định lặp vô ích (`strictly zero humans, no hands, zero 3D CGI...`) vào đầu prompt vì dễ gây kích hoạt ngược; thay bằng mô tả rõ chất liệu thật, hướng sáng vật lý, hạt giấy/mực/phim thật và khóa ở Cổng kiểm duyệt.
+3. **Nội Dung "Vừa Đủ" — Không Nhạt, Không Nhồi Chữ:**
+   - Mặc định mỗi ảnh chỉ chở **1 ý chính + 1 con số neo + tối đa 3 ý phụ ngắn** (**Chế độ Cân Bằng: 35–65 từ VN · Prompt 130–205 từ EN**).
+   - Chi tiết điều kiện, ngoại lệ, giải thích sâu và lưu ý pháp lý **đẩy xuống Caption Facebook đi kèm** thay vì nhồi lên ảnh. *(Chỉ dùng Mode Tối Giản 20–35 từ VN cho ảnh tuyên ngôn/tĩnh vật, hoặc Mode Thông Số 55–80 từ VN tối đa cho thẻ tóm tắt.)*
+4. **Logo Chuẩn Theo Từng Hãng Trên Google Flow (`library/brands/`):**
+   - Mỗi hãng có **1 nguồn sự thật duy nhất** trong [`library/brands/`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/library/brands/README.md) (sẵn **Manulife**, **AIA**, Daiichi Life, Generali) gồm `logo_flow_whitebg.png` và **Logo Lock Phrase** trong `brand.md`.
+   - Khi làm cho thương hiệu khác ngoài kho, tự nghiên cứu bảng màu, tải logo chính thức và tạo thêm 1 thư mục `library/brands/<brand>/`.
+5. **Lõi Đa Ngành + Mô-Đun Bảo Hiểm Nhân Thọ:**
+   - Mặc định vận hành ở chế độ **`PROMPT_ONLY`** (chỉ sinh ảnh trực tiếp khi người dùng yêu cầu).
+   - Khi đề bài là **Bảo hiểm Nhân thọ / Sức khỏe**, tự động áp dụng [`industries/life_insurance/playbook.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/industries/life_insurance/playbook.md) (kho ẩn dụ chống sáo mòn + Cổng tuân thủ pháp lý VN + mẫu Caption). Khi làm ngành khác, chỉ chạy lớp lõi.
 
 ---
 
-## 5. Lưu Trữ & Cấu Trúc Dự Án
-- Mỗi dự án nằm gọn trong `jobs/<PROJECT_NAME>/`: `brief.md` · `MASTER_PROMPTS.md` · `assets/` (logo/tư liệu gốc) · `refs/` (ảnh tham chiếu riêng nếu có) · `samples/` (ảnh chạy thử & bản chốt).
-- Không tạo bản sao rác (`*_v2_final`), luôn trả link clickable `[Tên file](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/...)`.
+## 2. Quy Trình Giao Tiếp Chuẩn (2 Nhịp Chốt)
+
+Mọi dự án mới đi qua **2 nhịp chốt** (xem chi tiết tại [`guides/studio_workflow.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/guides/studio_workflow.md)):
+1. **Nhịp chốt 1 — Nội dung, Góc nhìn & Caption:** Nhận ý tưởng / tài liệu / URL → tự nghiên cứu sâu số liệu xác thực → đề xuất chế độ mật độ chữ + dàn ý tiếng Việt từng khung + ẩn dụ hình ảnh không sáo mòn để người dùng chốt.
+2. **Nhịp chốt 2 — Chọn 3 Phong Cách Đa Họ & Định Dạng Xuất:** Đề xuất **3 phong cách thuộc 3 họ khác nhau** (kèm mã DNA trong [`library/dna/gallery.html`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/library/dna/gallery.html) để người dùng chọn bằng mắt) + chốt định dạng chuẩn Facebook (**Preset FB-1: Bộ 4 ảnh `1:1` lưới 2×2** — trong đó **Khung 1 bố cục Hero khác biệt hẳn Khung 2–4 để tránh lặp photocopy** — hoặc **Preset FB-2: Ảnh đơn / Carousel `4:5`**).
+- **Ngoại lệ *Fast-Track*:** Bỏ qua hỏi vòng vo nếu người dùng đã chốt đủ Nội dung + Phong cách + Định dạng trong 1 tin nhắn, hoặc đang chạy *"Học DNA ảnh này"*, *"Săn phong cách Pinterest"*, *"Sửa ảnh trả về"*.
 
 ---
 
-## 6. Bản Đồ Workspace V10.5
-- **Cẩm nang (`guides/`):**
-  - [`craft_styles.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/guides/craft_styles.md) — **32 công thức** chất liệu thủ công & đồ họa thông số (**14 lõi Trục A–D** + **18 mở rộng Trục E–H**) & kỹ thuật Diegetic Labeling.
-  - [`dna_engine.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/guides/dna_engine.md) — Giáo trình Học DNA từ 1 ảnh, Style Lock Block & săn tác phẩm thật.
-  - [`anti_slop.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/guides/anti_slop.md) — Lọc AI-Slop theo ngữ cảnh, **15 công thức tiêu đề** giàu sức hút, 3 chế độ mật độ chữ, Test 100px & `LOCAL_REPAIR` / `REBUILD`.
-  - [`studio_workflow.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/guides/studio_workflow.md) — Quy trình giao tiếp 2 nhịp chốt (3 bước), 5 bước thực thi (`PROMPT_ONLY`), 2 kịch bản Carousel 4 khung & thông số `gemini-nano-banana-3`.
-- **Kho tài nguyên (`library/`):** [`dna/`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/library/dna/README.md) (Kho Visual DNA hợp nhất + `index.json`), [`typography/`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/library/typography/MASTER_FONT_CATALOG.md) (12 nhóm font & phối chữ 2 màu hòa chất liệu).
-- **CLI (`scripts/`):** [`dna_vault.py`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/scripts/dna_vault.py) (5 lệnh: `add`, `list`, `show`, `fusion-args`, `remove`).
+## 3. Bản Đồ Workspace V11 (Một Nguồn Sự Thật Duy Nhất)
+
+- **Hướng dẫn (`guides/`):**
+  - [`styles.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/guides/styles.md) — Hệ 5 họ thẩm mỹ (39 công thức chọn lọc) & kỹ thuật Diegetic Labeling.
+  - [`dna_engine.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/guides/dna_engine.md) — Học DNA từ 1 ảnh + quy trình thu thập Pinterest tự động qua Chrome (`cua-driver` + `dna_vault.py inbox-*`).
+  - [`quality_gate.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/guides/quality_gate.md) — Chống mùi AI, mật độ chữ "vừa đủ", 12 công thức tiêu đề, Cổng 8/8 & vòng sửa ảnh (`LOCAL_REPAIR` / `REBUILD` / `STYLE_PIVOT`).
+  - [`studio_workflow.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/guides/studio_workflow.md) — Quy trình 2 nhịp chốt, nhịp Carousel chống lặp khuôn, Google Flow checklist & thông số Nano Banana 3.
+- **Tài nguyên (`library/`):**
+  - [`brands/`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/library/brands/README.md) — Brand Kit + `logo_flow_whitebg.png` + Logo Lock Phrase (Manulife, AIA, Daiichi Life, Generali).
+  - [`dna/`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/library/dna/README.md) — 21 ảnh Visual DNA người thật làm (`index.json`, `cards/`, `gallery.html`).
+  - [`typography/MASTER_FONT_CATALOG.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/library/typography/MASTER_FONT_CATALOG.md) — Phối chữ, màu 2 tầng & tem số liệu.
+- **Mô-đun ngành (`industries/`):** [`life_insurance/playbook.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/industries/life_insurance/playbook.md) — Kho ẩn dụ mới, tuân thủ Luật KDBH 2022 / TT67 & khung Caption Facebook.
+- **CLI & Kiểm định:** [`scripts/dna_vault.py`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/scripts/dna_vault.py) · [`tests/test_studio_integrity.py`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/tests/test_studio_integrity.py) · [`jobs/README.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/jobs/README.md).
