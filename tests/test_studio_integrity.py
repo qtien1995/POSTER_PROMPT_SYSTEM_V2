@@ -203,8 +203,8 @@ def check_job_prompts() -> None:
             if "lưu ý:" in low and "logo" not in low:
                 continue
             wc = len(blk.split())
-            if not (100 <= wc <= 240):
-                fail(f"{entry} prompt #{idx} out of V11 length bounds ({wc} words, expected 100-240)")
+            if not (100 <= wc <= 270):
+                fail(f"{entry} prompt #{idx} out of V11 length bounds ({wc} words, expected 100-270)")
             for bad in PROMPT_POISON + NEGATIVE_BLOAT + CLI_FLAG_LEAKS:
                 if bad in low:
                     fail(f"{entry} prompt #{idx} contains forbidden phrase '{bad}'")

@@ -17,15 +17,16 @@ Bộ tiêu chuẩn kiểm định duy nhất của **Visual DNA Studio V11** —
 
 ---
 
-## 2. Kỷ Luật Mật Độ Nội Dung "Vừa Đủ" (3 Chế Độ Tinh Gọn)
+## 2. Kỷ Luật Mật Độ Nội Dung "Vừa Đủ" (4 Chế Độ Theo Tỷ Lệ Khung)
 
-> **Quy tắc vàng V11:** Mọi khung ảnh mặc định đi theo **Chế độ Cân Bằng** — **1 ý chính + 1 con số neo + tối đa 3 ý phụ ngắn**. Phần giải thích sâu, điều kiện chi tiết và lưu ý pháp lý **chuyển hết xuống Caption Facebook đi kèm**.
+> **Quy tắc vàng V11:** Chọn mật độ chữ theo đúng **tỷ lệ khung hình và mục đích**: ảnh vuông `1:1` / dọc ngắn `4:5` mặc định đi theo **Chế độ Cân Bằng** (`35–65 từ VN`), còn **Poster đơn dọc `9:16` giới thiệu trọn sản phẩm** dùng **Chế độ Poster Dọc Thông Số (`80–115 từ VN`, chia 4 tầng mạch lạc)**. Điều kiện dài, ngoại lệ và lưu ý pháp lý vẫn đẩy xuống Caption đi kèm.
 
 | Chế độ | Khi nào dùng | Trần chữ tiếng Việt trên ảnh | Độ dài Prompt EN | Cấu trúc thị giác khuyên dùng |
 | :--- | :--- | :---: | :---: | :--- |
 | **Tối Giản (*Editorial Hero*)** | Tuyên ngôn thương hiệu, ảnh Tĩnh vật, **Khung 1 (`01/04`) của Bộ 4 ảnh**. | **20–40 từ VN** | **115–165 từ** | Logo + 1 Tiêu đề sắc (2 tầng màu) + 1 câu dẫn ngắn hoặc 1 con số neo + Chủ thể giàu khoảng thở. |
-| **Cân Bằng (*Balanced Story* — Mặc định)** | Hầu hết ảnh đơn `4:5` và **Khung 2–4** kể chuyện/giáo dục/giới thiệu sản phẩm. | **35–65 từ VN** | **140–205 từ** | Logo + Tiêu đề 2 tầng + **tối đa 2–3 ý ngắn có mũi tên chốt `→`** + **2–4 nhãn gắn trực tiếp vào vật thể (*Diegetic Labels*)** + Chân trang gọn. |
-| **Thông Số (*Compact Spec*)** | Tờ tóm tắt quyền lợi/thông số để khách lưu về xem nhanh. | **55–80 từ VN** *(trần cứng — nếu nhiều hơn, tách thành 4 khung hoặc đẩy xuống Caption)* | **165–225 từ** | Lưới Swiss 2–3 cột, Lưới tọa độ sáng (`#39`), Thẻ 3 hộp tối đa 1 dòng/hộp, hoặc Blueprint có 3 đường gióng `☑`. |
+| **Cân Bằng (*Balanced Story* — Mặc định `1:1` / `4:5`)** | Hầu hết ảnh đơn `4:5` và **Khung 2–4** kể chuyện/giáo dục/giới thiệu sản phẩm. | **35–65 từ VN** | **140–205 từ** | Logo + Tiêu đề 2 tầng + **tối đa 2–3 ý ngắn có mũi tên chốt `→`** + **2–4 nhãn gắn trực tiếp vào vật thể (*Diegetic Labels*)** + Chân trang gọn. |
+| **Thông Số Ngắn (*Compact Spec* `1:1` / `4:5`)** | Thẻ tóm tắt quyền lợi trên khung vuông/ngắn để khách lưu xem nhanh. | **55–80 từ VN** | **165–225 từ** | Lưới Swiss 2–3 cột, Lưới tọa độ sáng (`#39`), Thẻ 3 hộp tối đa 1 dòng/hộp, hoặc Blueprint có 3 đường gióng `☑`. |
+| **Poster Dọc Thông Số (*Tall Spec* `9:16`)** | **1 Poster dọc `9:16`** (Zalo / Stories / Tờ rơi số) cần chở trọn quyền lợi sản phẩm trong 1 khung duy nhất. | **80–115 từ VN** *(chia đều 4 tầng, mỗi dòng 5–8 từ, cấm viết đoạn văn)* | **195–265 từ** | 4 tầng dọc thoáng mắt: Header + Hero con số neo → Trục mốc/sơ đồ trực quan → 3 thẻ/khối thông số gọn (`01/02/03`) → Chân trang gọn. |
 
 ---
 
@@ -56,7 +57,7 @@ Chỉ xuất `MASTER_PROMPTS.md` khi đạt đủ 8/8:
 | 2 | **1 họ · 1 công thức rõ ràng** | Bám đúng 1 công thức trong [`guides/styles.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/guides/styles.md) hoặc 1 thẻ DNA trong `library/dna/`, không trộn lộn 3–4 trường phái. |
 | 3 | **Chi tiết vật lý thật** | Có 1 hướng sáng rõ ràng + tối thiểu 2 dấu hiệu chất liệu/in ấn/ảnh phim thật (hạt giấy, hạt phim 35mm, vân khắc, lưới tọa độ...). |
 | 4 | **Sạch định dạng & Khẳng định** | Thuần tiếng Anh trong khối ` ```text `, không `--ar`/`--v`/`[placeholder]`, không từ *Prompt Poison*, không chuỗi phủ định `strictly zero humans...`. |
-| 5 | **Đúng độ dài & Mật độ vừa đủ** | Khớp trần từ VN (20–40 / 35–65 / 55–80) và độ dài prompt (115–225 từ EN); chữ tiếng Việt trong `""` đúng 100% dấu thanh. |
+| 5 | **Đúng độ dài & Mật độ vừa đủ** | Khớp trần từ VN theo tỷ lệ khung (`20–40` / `35–65` / `55–80` / `80–115` cho `9:16`) và độ dài prompt (`115–265 từ EN`); chữ tiếng Việt trong `""` đúng 100% dấu thanh. |
 | 6 | **Logo đúng hãng & khóa hình** | Đính kèm `library/brands/<brand>/logo_flow_whitebg.png` và dùng nguyên văn **Logo Lock Phrase** trong `brand.md`. |
 | 7 | **Bảng màu & Tương phản chữ** | Tối đa 3–5 sắc khớp màu hãng; tách rõ tiêu đề chính – chữ phụ bằng 2 sắc tương phản hoặc độ lớn; thu nhỏ `100×100px` vẫn đọc ngay ý chính. |
 | 8 | **Tuân thủ ngành & có Caption** | Với Bảo hiểm Nhân thọ: qua đủ 5 mục tuân thủ tại [`industries/life_insurance/playbook.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/industries/life_insurance/playbook.md) và có Caption Facebook đi kèm. |

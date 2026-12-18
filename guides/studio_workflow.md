@@ -9,7 +9,7 @@ Quy trình vận hành chuẩn của **Visual DNA Studio V11** (mặc định **
 | Nhịp | Việc AI làm trước khi hỏi | Quyết định bạn chốt |
 | :--- | :--- | :--- |
 | **Nhịp 1 · Nội dung & Caption** | Tiếp nhận ý tưởng, PDF/brochure, ảnh hoặc URL → nghiên cứu sâu số liệu thật → nếu là Bảo hiểm Nhân thọ thì tải [`industries/life_insurance/playbook.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/industries/life_insurance/playbook.md) → lên dàn ý chữ Việt "vừa đủ" (35–65 từ/khung), chọn ẩn dụ thị giác mới và phác thảo Caption đi kèm. | Duyệt nội dung, con số và góc tiếp cận. |
-| **Nhịp 2 · Chọn Phong Cách (Đa Họ) & Định Dạng** | Đề xuất **3 phong cách thuộc 3 họ khác nhau** (kèm mã DNA trong [`library/dna/gallery.html`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/library/dna/gallery.html) để bạn nhìn ảnh mẫu rồi chọn) + gợi ý 2 preset Facebook chuẩn (`Preset FB-1: Bộ 4 ảnh 1:1 lưới 2×2` hoặc `Preset FB-2: Ảnh đơn / Carousel 4:5`). | Chọn **1 phong cách** (hoặc **xuất mỗi phong cách 1 ảnh thử**) + chốt định dạng. |
+| **Nhịp 2 · Chọn Phong Cách Sáng Tạo & Định Dạng** | Đề xuất **3 phương án thật sự độc bản** — **khác nhau ở cả 3 tầng: Ý niệm ẩn dụ · Cấu trúc bố cục · Chất liệu/Trường phái** (không đóng khung ngành nào chỉ hợp họ nào; khai thác linh hoạt cả 39 công thức kể cả mỹ thuật thủ công như Sơn mài, Khắc đồng, Thủy mặc, Art Deco cho Tài chính/Bảo hiểm). Bắt buộc soi trực tiếp ảnh DNA qua `read_file` trước khi gắn Reference #2; chỉ kéo Reference #2 khi ảnh DNA thực sự cộng hưởng, còn lại chạy thẳng công thức chuẩn kèm Reference #1 (Logo hãng) để giữ trọn tính sáng tạo. | Chọn **1 phương án** (hoặc **xuất cả 3 bản độc lập**) + chốt định dạng. |
 
 - **Quy tắc khi chọn "Mỗi phong cách 1 cái":**
   - Ảnh đơn → xuất đủ **3 prompt hoàn chỉnh** (mỗi họ 1 bản).
@@ -35,7 +35,7 @@ Một lỗi phổ biến ở bản cũ là cả 4 khung `1:1` dùng y hệt 1 kh
 
 Ngay đầu mỗi prompt trong `MASTER_PROMPTS.md`, luôn ghi rõ bảng đính kèm 2–3 file để bạn kéo thả trong 5 giây:
 1. **Reference Image #1 (Logo):** `library/brands/<brand>/logo_flow_whitebg.png` — khóa bằng nguyên văn **Logo Lock Phrase** trong `brand.md`.
-2. **Reference Image #2 (Neo gu thẩm mỹ — nếu dùng DNA):** `library/dna/images/<slug>.<ext>` (ảnh người thật làm từ kho DNA) — kéo chất liệu, ánh sáng, nhịp chữ thật.
+2. **Reference Image #2 (Tùy chọn — chỉ đính kèm khi ảnh DNA khớp chủ đề & bố cục):** `library/dna/images/<slug>.<ext>` (ảnh người thật làm đã soi bằng `read_file` xác nhận ăn nhập khí chất). Nếu làm Poster thông số dọc `9:16` mà kho DNA chưa có ảnh neo khớp bố cục, **bỏ qua Reference #2** để tránh Google Flow bị nhiễm chủ thể lạ, chỉ kéo Reference #1 (Logo) + mô tả công thức chuẩn từ `guides/styles.md`.
 3. **Reference Image #3 (Chỉ cho Khung `02/04 → 04/04`):** Ảnh **Khung `01/04` đã chốt** để khóa đồng bộ màu, chất liệu giấy/phim và kiểu chữ xuyên suốt cả bộ 4 khung.
 
 ---

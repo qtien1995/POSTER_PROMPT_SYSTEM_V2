@@ -6,13 +6,15 @@ Hệ thống **nghiên cứu sản phẩm sâu, thiết kế hình ảnh có gu 
 
 ## 1. Năm Nguyên Tắc Cốt Lõi V11
 
-1. **Đa Họ Thẩm Mỹ — Thoát Khỏi Một Khuôn Mẫu (*5 Visual Families*):**
-   - Không còn đóng khung trong một gu giấy cắt/gouache nền kem. Hệ thống khai thác **5 họ thị giác** tại [`guides/styles.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/guides/styles.md) và **21 ảnh DNA người thật làm** tại [`library/dna/gallery.html`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/library/dna/gallery.html):
-     1. **Thủ công & In ấn (`craft`)** — Cắt giấy nổi, Risograph chồng mực, Khắc gỗ/Lino, Gouache, Khắc đồng, Sơn Mài, Đông Hồ, Letterpress, Cyanotype...
-     2. **Đồ họa Poster Hiện đại (`graphic`)** — Swiss Grid, Bauhaus, Tối giản Nhật Bản (75% khoảng trắng), Chữ cỡ đại tách đôi, Mảng màu phẳng kiến trúc.
-     3. **Minh họa Biên tập Đương đại (`editorial`)** — Vector hạt nhiễu (*stipple grain*), Minh họa ý niệm tạp chí (kiểu NYT/Monocle/Andrea De Santis), Nét mực Ligne Claire / New Yorker.
-     4. **Tĩnh vật Dàn dựng *không người* (`still_life`)** — Chụp tĩnh vật đơn sắc cùng tông hãng, Flat-lay mảng màu tương phản, Tĩnh vật điêu khắc cân bằng, Vải lanh ánh sáng bên.
-     5. **Đồ họa Thông số & Sơ đồ (`spec`)** — Lưới tọa độ nền sáng, Thước đo ẩn dụ tạp chí, Lưới 4 ô mộc bản, Blueprint CAD, Bento sổ cái, Isotype.
+1. **Ưu Tiên Số 1 Là Tính Sáng Tạo Độc Bản — Không Rập Khuôn Ngành Hay Bố Cục (*5 Visual Families*):**
+   - Không đóng khung phong cách nào chỉ dành cho ngành nào: mọi chất liệu trong **39 công thức / 5 họ thị giác** tại [`guides/styles.md`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/guides/styles.md) (từ **Sơn Mài, Khắc Đồng tiền giấy, Thủy Mặc, Pochoir Art Deco, Đông Hồ** cho đến **Swiss Grid, Bauhaus, Editorial, Still Life, Blueprint**) đều có thể ứng dụng đột phá cho **Bảo hiểm / Tài chính** hay bất kỳ ngành nào — miễn có **ý niệm thị giác bất ngờ ăn khớp câu chuyện** và **vùng thở sạch cho chữ**.
+   - Khi xuất nhiều phương án cho cùng 1 đề bài, **BẮT BUỘC khác biệt ở cả 3 tầng: khác Ý niệm ẩn dụ · khác Cấu trúc bố cục · khác Chất liệu thẩm mỹ** — cấm lặp lại cùng 1 khung xương (vd: 3 hộp `01/02/03`) hay cùng 1 hình ảnh (vd: 3 bậc thang) rồi chỉ thay lớp da.
+   - 5 họ thị giác cùng **21 ảnh DNA người thật làm** tại [`library/dna/gallery.html`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/library/dna/gallery.html):
+     1. **Thủ công & In ấn (`craft`)** — Sơn Mài mài lì, Khắc đồng tiền giấy, Pochoir Art Deco, Cắt giấy nổi, Risograph, Khắc gỗ/Lino, Thủy mặc, Gouache, Đông Hồ, Letterpress, Cyanotype...
+     2. **Đồ họa Poster Hiện đại (`graphic`)** — Swiss Grid, Bauhaus, Polish Poster siêu thực, Tối giản Nhật Bản, Mảng màu phẳng.
+     3. **Minh họa Biên tập Đương đại (`editorial`)** — Vector hạt nhiễu (*stipple grain*), Minh họa ý niệm tạp chí (NYT/Monocle), Ligne Claire / New Yorker.
+     4. **Tĩnh vật Dàn dựng *không người* (`still_life`)** — Tĩnh vật đơn sắc, Flat-lay mảng màu tương phản, Tĩnh vật điêu khắc cân bằng, Vải lanh ánh sáng bên.
+     5. **Đồ họa Thông số & Sơ đồ (`spec`)** — Blueprint CAD, Thẻ giấy cắt nổi, Lưới tọa độ sáng, Thước đo ẩn dụ tạp chí, Bản vẽ sáng chế tách lớp, Isotype.
 2. **Chống "Mùi AI" Bằng Chất Liệu Thật & Bố Cục Có Gu:**
    - **Cấm tuyệt đối:** Người chụp ảnh thật, chân dung/bàn tay tả thực, nhân vật 3D CGI nhựa bóng, bokeh phố đêm cam-xanh, ẩn dụ sáo mòn (khiên/ô/tim/nhà phát sáng). *(Cho phép vật thể chụp tĩnh vật không người và nhân vật vẽ tay phẳng 2D tối giản khi hợp câu chuyện.)*
    - **Khóa ảnh neo do người thật làm:** Kho [`library/dna/`](file:///d:/AI/POSTER_PROMPT_SYSTEM_V2/library/dna/README.md) ưu tiên ảnh nguồn người thật (`ai_generated: false`); ảnh AI (nếu có) bắt buộc gắn `dna_role: "layout"` và không bao giờ dùng làm neo bề mặt.
